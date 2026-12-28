@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "productivity",
+    "name": "Productivity",
+    "description": "Task managers, note-taking apps, alarms, and workflow utilities for Android.",
+    "icon": "briefcase",
+    "section": "apps"
+  },
+  {
+    "slug": "security-privacy",
+    "name": "Security & Privacy",
+    "description": "VPNs, password managers, encrypted messengers, and privacy-first tools.",
+    "icon": "shield-check",
+    "section": "apps"
+  },
+  {
+    "slug": "media-video",
+    "name": "Media & Video",
+    "description": "Video players, streaming clients, audio tools, and gallery applications.",
+    "icon": "play-circle",
+    "section": "apps"
+  },
+  {
+    "slug": "education",
+    "name": "Education",
+    "description": "Language learning, study companions, and knowledge applications.",
+    "icon": "graduation-cap",
+    "section": "apps"
+  },
+  {
+    "slug": "browsers-internet",
+    "name": "Browsers & Internet",
+    "description": "Fast, privacy-respecting web browsers and network utilities.",
+    "icon": "globe",
+    "section": "apps"
+  },
+  {
+    "slug": "navigation-maps",
+    "name": "Navigation & Maps",
+    "description": "Offline GPS navigation, trail maps, and travel companions.",
+    "icon": "map-pin",
+    "section": "apps"
+  },
+  {
+    "slug": "utilities",
+    "name": "Utilities & Tools",
+    "description": "Weather clients, file managers, launchers, and system utilities.",
+    "icon": "wrench",
+    "section": "apps"
+  },
+  {
+    "slug": "strategy-games",
+    "name": "Strategy Games",
+    "description": "Tactical, tower-defense, and turn-based strategy games for Android.",
+    "icon": "swords",
+    "section": "games"
+  },
+  {
+    "slug": "roguelike-rpg",
+    "name": "Roguelike & RPG",
+    "description": "Dungeon crawlers, role-playing adventures, and indie Android games.",
+    "icon": "gamepad-2",
+    "section": "games"
+  },
+  {
+    "slug": "open-source-forks",
+    "name": "Open-Source & Forks",
+    "description": "Legitimately redistributable open-source Android apps and authorized community forks.",
+    "icon": "code-2",
+    "section": "mods"
+  }
+]

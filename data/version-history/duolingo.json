@@ -1,0 +1,15 @@
+{
+  "slug": "duolingo",
+  "packageName": "com.duolingo",
+  "versions": [
+    {
+      "version": "6.12.4",
+      "releaseDate": "2026-12-15",
+      "changelog": "Audio playback optimizations and course path refinements.",
+      "androidRequirement": "8.0+",
+      "fileSize": "82 MB",
+      "source": "Google Play Official",
+      "verified": true
+    }
+  ]
+}

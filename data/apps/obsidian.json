@@ -1,0 +1,75 @@
+{
+  "id": "md.obsidian",
+  "slug": "obsidian",
+  "packageName": "md.obsidian",
+  "name": "Obsidian",
+  "developer": "Dynalist Inc.",
+  "section": "apps",
+  "category": "productivity",
+  "distributionType": "official",
+  "description": "Obsidian is a local-first Markdown knowledge base and note-taking application for Android. Your notes are stored as plain Markdown files on your device with support for backlinks, graph view, and community plugins.",
+  "shortSummary": "Local-first Markdown note-taking and personal knowledge base for Android with graph view and plugins.",
+  "features": [
+    "Plain-text Markdown files stored locally on your device",
+    "Bi-directional wikilinks, backlinks, and interactive Graph View",
+    "Canvas workspace and community plugin ecosystem",
+    "Optional end-to-end encrypted Obsidian Sync"
+  ],
+  "verifiedVersion": "1.7.7",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "1.7.7",
+      "releaseDate": "2026-12-11",
+      "changelog": "Mobile toolbar customization and faster vault indexing.",
+      "androidRequirement": "8.0+",
+      "fileSize": "31 MB",
+      "source": "Google Play Official",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "8.0+",
+  "architecture": ["arm64-v8a", "armeabi-v7a"],
+  "fileSize": "31 MB",
+  "icon": "/icons/apps/obsidian.svg",
+  "screenshots": [],
+  "officialWebsite": "https://obsidian.md/mobile",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=md.obsidian",
+  "repositoryUrl": null,
+  "downloadUrl": "https://obsidian.md/download",
+  "downloadLabel": "Official Obsidian Download",
+  "officialSource": "Obsidian / Google Play",
+  "license": "Proprietary (Free for personal use)",
+  "whatsNew": "Faster initial vault loading and improved mobile quick-switcher.",
+  "installationSteps": [
+    "Download Obsidian from Google Play or obsidian.md/download.",
+    "Create a new local vault or open an existing folder of Markdown files.",
+    "Configure mobile toolbar shortcuts for daily note-taking."
+  ],
+  "faqs": [
+    {
+      "question": "Do I own my notes in Obsidian?",
+      "answer": "Yes. Notes are stored as standard .md files directly on your Android storage."
+    }
+  ],
+  "relatedSlugs": ["alarmy", "duolingo"],
+  "alternativeSlugs": [],
+  "featured": false,
+  "trending": false,
+  "editorialPick": true,
+  "editorialNote": "Best-in-class local-first Markdown knowledge base.",
+  "sourceAttribution": "Official Obsidian website and Google Play listing.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "Obsidian APK for Android – Markdown Notes & Official Download | APKORA",
+    "description": "Explore Obsidian for Android, local-first Markdown note-taking, compatibility, and official download options.",
+    "keywords": ["Obsidian APK", "Obsidian Android", "Markdown notes Android"],
+    "canonicalPath": "/apps/obsidian/",
+    "noindex": false
+  }
+}

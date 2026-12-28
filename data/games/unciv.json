@@ -1,0 +1,94 @@
+{
+  "id": "com.unciv.app",
+  "slug": "unciv",
+  "packageName": "com.unciv.app",
+  "name": "Unciv",
+  "developer": "Yair Morgenstern",
+  "section": "games",
+  "category": "strategy-games",
+  "distributionType": "open-source",
+  "description": "Unciv is an open-source, lightweight 4X turn-based civilization-building strategy game for Android inspired by Civilization V, featuring mod support, map editors, and asynchronous multiplayer.",
+  "shortSummary": "Open-source 4X turn-based civilization strategy game for Android with built-in mod support.",
+  "features": [
+    "Classic 4X gameplay: explore, expand, exploit, and exterminate",
+    "Built-in community mod browser for rulesets, nations, and tilesets",
+    "Lightweight footprint (~25 MB) with offline single-player",
+    "Cross-platform multiplayer and map editor"
+  ],
+  "verifiedVersion": "5.0.8",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "5.0.8",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 5.0.8 from F-Droid.",
+      "androidRequirement": "5.0+",
+      "fileSize": "26 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "4.14.12",
+      "releaseDate": "2026-12-16",
+      "changelog": "AI diplomacy tuning and mod loader stability fixes.",
+      "androidRequirement": "5.0+",
+      "fileSize": "26 MB",
+      "source": "GitHub Official / F-Droid",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "5.0+",
+  "architecture": [
+    "universal"
+  ],
+  "fileSize": "26 MB",
+  "icon": "/icons/apps/unciv.svg",
+  "screenshots": [],
+  "officialWebsite": "https://github.com/yairm210/Unciv",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.unciv.app",
+  "repositoryUrl": "https://github.com/yairm210/Unciv",
+  "downloadUrl": "https://github.com/yairm210/Unciv/releases",
+  "downloadLabel": "Official GitHub & F-Droid Releases",
+  "officialSource": "GitHub / F-Droid",
+  "license": "MPL-2.0",
+  "whatsNew": "Improved AI pathfinding and updated community mod compatibility.",
+  "installationSteps": [
+    "Download Unciv from GitHub Releases, F-Droid, or Google Play.",
+    "Start a Quick Game or customize map size and difficulty.",
+    "Explore the in-game Mods menu to add community tilesets and civilizations."
+  ],
+  "faqs": [
+    {
+      "question": "Does Unciv support mods on Android?",
+      "answer": "Yes. Unciv includes a built-in mod manager that downloads verified community mods directly inside the game."
+    }
+  ],
+  "relatedSlugs": [
+    "mindustry",
+    "shattered-pixel-dungeon"
+  ],
+  "alternativeSlugs": [
+    "mindustry"
+  ],
+  "featured": false,
+  "trending": false,
+  "editorialPick": false,
+  "sourceAttribution": "Official Unciv GitHub repository and F-Droid package.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "Unciv APK for Android – Open-Source 4X Strategy Game | APKORA",
+    "description": "Get Unciv for Android from official GitHub and F-Droid releases. Lightweight 4X turn-based strategy with built-in mod support.",
+    "keywords": [
+      "Unciv APK",
+      "Unciv Android",
+      "4X strategy game Android"
+    ],
+    "canonicalPath": "/games/unciv/",
+    "noindex": false
+  }
+}

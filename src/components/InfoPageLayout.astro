@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  heading: string;
+  noindex?: boolean;
+}
+
+const { title, description, canonicalPath, heading, noindex = false } = Astro.props;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath={canonicalPath}
+  noindex={noindex}
+>
+  <div class="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:px-8">
+    <Breadcrumbs items={[{ name: 'Home', url: '/' }, { name: heading, url: canonicalPath }]} />
+    <article class="rounded-3xl border border-slate-200 bg-white p-6 sm:p-10 dark:border-slate-800 dark:bg-slate-900">
+      <h1 class="text-3xl font-extrabold tracking-tight text-[#0F172A] dark:text-white">
+        {heading}
+      </h1>
+      <div class="mt-6 space-y-5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+        <slot />
+      </div>
+    </article>
+  </div>
+</BaseLayout>

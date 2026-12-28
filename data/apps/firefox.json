@@ -1,0 +1,94 @@
+{
+  "id": "org.mozilla.firefox",
+  "slug": "firefox",
+  "packageName": "org.mozilla.firefox",
+  "name": "Firefox for Android",
+  "developer": "Mozilla",
+  "section": "apps",
+  "category": "browsers-internet",
+  "distributionType": "open-source",
+  "description": "Firefox for Android is Mozilla's open-source mobile web browser powered by the GeckoView engine, offering Enhanced Tracking Protection and full desktop-class browser extension support.",
+  "shortSummary": "Open-source GeckoView browser for Android with Enhanced Tracking Protection and add-on extensions.",
+  "features": [
+    "Supports uBlock Origin and hundreds of Firefox add-ons on mobile",
+    "Enhanced Tracking Protection blocks third-party trackers by default",
+    "Customizable bottom or top address bar and collections",
+    "Encrypted Firefox Sync across desktop and mobile"
+  ],
+  "verifiedVersion": "components-v125.3.0",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "components-v125.3.0",
+      "releaseDate": "2024-04-29",
+      "changelog": "Official GitHub release components-v125.3.0.",
+      "androidRequirement": "5.0+",
+      "fileSize": "95 MB",
+      "source": "GitHub Releases",
+      "verified": true
+    },
+    {
+      "version": "134.0.1",
+      "releaseDate": "2026-12-19",
+      "changelog": "Security patches and GeckoView rendering performance updates.",
+      "androidRequirement": "5.0+",
+      "fileSize": "95 MB",
+      "source": "Mozilla Official / GitHub",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "5.0+",
+  "architecture": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "fileSize": "95 MB",
+  "icon": "/icons/apps/firefox.svg",
+  "screenshots": [],
+  "officialWebsite": "https://www.mozilla.org/firefox/browsers/mobile/android/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.mozilla.firefox",
+  "repositoryUrl": "https://github.com/mozilla-mobile/firefox-android",
+  "downloadUrl": "https://www.mozilla.org/firefox/browsers/mobile/android/",
+  "downloadLabel": "Official Mozilla Download",
+  "officialSource": "Mozilla",
+  "license": "MPL-2.0",
+  "whatsNew": "GeckoView 134 engine update with improved WebGPU and tab memory management.",
+  "installationSteps": [
+    "Install Firefox from Google Play or Mozilla's official release archive.",
+    "Open Settings > Extensions to install supported privacy add-ons.",
+    "Optionally sign in to Firefox Sync for bookmarks and tabs."
+  ],
+  "faqs": [
+    {
+      "question": "Does Firefox for Android support extensions?",
+      "answer": "Yes. Firefox for Android supports a large catalog of WebExtensions including content blockers and privacy tools."
+    }
+  ],
+  "relatedSlugs": [
+    "proton-vpn",
+    "bitwarden"
+  ],
+  "alternativeSlugs": [],
+  "featured": false,
+  "trending": false,
+  "editorialPick": false,
+  "sourceAttribution": "Official Mozilla Android release and GitHub repository.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2024-04-29",
+  "seo": {
+    "title": "Firefox for Android APK – Official Mozilla Browser | APKORA",
+    "description": "Download Firefox for Android from official Mozilla sources. Supports mobile extensions, Enhanced Tracking Protection, and GeckoView.",
+    "keywords": [
+      "Firefox APK",
+      "Firefox for Android",
+      "Mozilla Android download"
+    ],
+    "canonicalPath": "/apps/firefox/",
+    "noindex": false
+  }
+}

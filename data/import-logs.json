@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-12-27T23:59:29.973Z",
+    "status": "success",
+    "messagesScanned": 10,
+    "newDiscoveries": 8,
+    "updatedRecords": 2,
+    "duplicatesSkipped": 0,
+    "errors": []
+  }
+]

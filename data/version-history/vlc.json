@@ -1,0 +1,24 @@
+{
+  "slug": "vlc",
+  "packageName": "org.videolan.vlc",
+  "versions": [
+    {
+      "version": "3.7.2",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 3.7.2 from F-Droid.",
+      "androidRequirement": "5.0+",
+      "fileSize": "39 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "3.6.3",
+      "releaseDate": "2026-12-10",
+      "changelog": "Updated libVLC decoder and Android 15 media session improvements.",
+      "androidRequirement": "5.0+",
+      "fileSize": "39 MB",
+      "source": "VideoLAN Official / F-Droid",
+      "verified": true
+    }
+  ]
+}

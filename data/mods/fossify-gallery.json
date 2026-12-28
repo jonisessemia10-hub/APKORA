@@ -1,0 +1,95 @@
+{
+  "id": "org.fossify.gallery",
+  "slug": "fossify-gallery",
+  "packageName": "org.fossify.gallery",
+  "name": "Fossify Gallery",
+  "developer": "Fossify",
+  "section": "mods",
+  "category": "open-source-forks",
+  "distributionType": "authorized-mod",
+  "description": "Fossify Gallery is the official community-maintained open-source fork of Simple Gallery, continuing development with Material You theming, offline photo editing, EXIF stripping, and zero ads or telemetry.",
+  "shortSummary": "Authorized open-source community fork of Simple Gallery with Material You, photo editor, and zero ads.",
+  "features": [
+    "Authorized community continuation of Simple Mobile Tools Gallery",
+    "Offline photo and video viewer with built-in crop/rotate editor",
+    "PIN, pattern, or fingerprint folder protection and recycle bin",
+    "Zero internet permission required — 100% private and offline"
+  ],
+  "verifiedVersion": "1.14.3",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "1.14.3",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 1.14.3 from F-Droid.",
+      "androidRequirement": "8.0+",
+      "fileSize": "14 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "1.5.2",
+      "releaseDate": "2026-12-12",
+      "changelog": "Improved RAW image thumbnail decoding and Material You color accents.",
+      "androidRequirement": "8.0+",
+      "fileSize": "14 MB",
+      "source": "Fossify GitHub / F-Droid",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "8.0+",
+  "architecture": [
+    "universal"
+  ],
+  "fileSize": "14 MB",
+  "icon": "/icons/apps/fossify-gallery.svg",
+  "screenshots": [],
+  "officialWebsite": "https://www.fossify.org/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.fossify.gallery",
+  "repositoryUrl": "https://github.com/FossifyOrg/Gallery",
+  "downloadUrl": "https://github.com/FossifyOrg/Gallery/releases",
+  "downloadLabel": "Official Fossify GitHub & F-Droid",
+  "officialSource": "FossifyOrg / F-Droid",
+  "license": "GPL-3.0",
+  "whatsNew": "Faster folder thumbnail caching and Android 15 predictive back gesture support.",
+  "installationSteps": [
+    "Download Fossify Gallery from GitHub Releases, F-Droid, or Google Play.",
+    "Grant media access so local photos and videos appear cleanly.",
+    "Customize theme colors and hidden folder protection in Settings."
+  ],
+  "faqs": [
+    {
+      "question": "Why is Fossify Gallery listed under Authorized Mods & Forks?",
+      "answer": "Fossify Gallery is a legitimate, GPL-3.0 licensed open-source fork of Simple Gallery created after the original suite was acquired, maintaining an ad-free, telemetry-free codebase."
+    }
+  ],
+  "relatedSlugs": [
+    "vlc",
+    "organic-maps"
+  ],
+  "alternativeSlugs": [
+    "vlc"
+  ],
+  "featured": true,
+  "trending": true,
+  "editorialPick": true,
+  "editorialNote": "Cleanest ad-free, offline-only Android gallery fork.",
+  "sourceAttribution": "Official FossifyOrg GitHub repository and F-Droid listing.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "Fossify Gallery APK – Authorized Open-Source Gallery Fork | APKORA",
+    "description": "Download Fossify Gallery for Android, the authorized GPL-3.0 open-source fork of Simple Gallery with zero ads and offline photo editing.",
+    "keywords": [
+      "Fossify Gallery APK",
+      "open-source gallery Android",
+      "Simple Gallery fork"
+    ],
+    "canonicalPath": "/mods/fossify-gallery/",
+    "noindex": false
+  }
+}

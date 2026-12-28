@@ -1,0 +1,24 @@
+---
+import InfoPageLayout from '../components/InfoPageLayout.astro';
+---
+
+<InfoPageLayout
+  title="Android Installation Guides | APKORA"
+  description="Step-by-step guide to safely installing official Android apps, F-Droid packages, and verified APK releases."
+  canonicalPath="/installation-guides/"
+  heading="Android Installation Guides"
+>
+  <h2 class="text-lg font-bold text-[#0F172A] dark:text-white">1. Installing via Google Play or F-Droid (Recommended)</h2>
+  <p>
+    Installing directly from Google Play or the F-Droid client automatically handles CPU
+    architecture selection (<code>arm64-v8a</code>, <code>armeabi-v7a</code>), cryptographic
+    signature verification, and automatic updates.
+  </p>
+  <h2 class="pt-2 text-lg font-bold text-[#0F172A] dark:text-white">2. Installing Official Standalone APKs</h2>
+  <ol class="list-decimal space-y-2 pl-5">
+    <li>Download the APK only from the developer's official website or GitHub Releases page.</li>
+    <li>Match your device CPU architecture (most modern Android phones use <code>arm64-v8a</code>).</li>
+    <li>When prompted on Android 8+, grant your browser or file manager temporary permission to install unknown apps.</li>
+    <li>Verify the app permissions before tapping Install, then disable the unknown-apps permission afterward.</li>
+  </ol>
+</InfoPageLayout>

@@ -1,0 +1,356 @@
+---
+import {
+  Calendar,
+  CheckCircle2,
+  Code2,
+  Cpu,
+  Download,
+  ExternalLink,
+  HelpCircle,
+  History,
+  Info,
+  ShieldCheck,
+  Smartphone,
+} from 'lucide-astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import AppCard from './AppCard.astro';
+import { loadAllPublishedApps, loadCategories } from '../lib/catalog';
+import type { AppRecord } from '../lib/schema';
+import { buildSoftwareApplicationJsonLd } from '../lib/seo/metadata';
+import { formatDate, getDistributionLabel } from '../lib/utils';
+
+interface Props {
+  app: AppRecord;
+}
+
+const { app } = Astro.props;
+const allApps = loadAllPublishedApps();
+const categories = loadCategories();
+const categoryObj = categories.find((c) => c.slug === app.category);
+const categoryMap = new Map(categories.map((c) => [c.slug, c.name]));
+
+const sectionLabel =
+  app.section === 'games' ? 'Games' : app.section === 'mods' ? 'Authorized Mods' : 'Apps';
+const sectionHref = `/${app.section}/`;
+
+const relatedApps = app.relatedSlugs
+  .map((s) => allApps.find((a) => a.slug === s))
+  .filter((a): a is AppRecord => Boolean(a));
+
+const alternativeApps = app.alternativeSlugs
+  .map((s) => allApps.find((a) => a.slug === s))
+  .filter((a): a is AppRecord => Boolean(a));
+
+const distLabel = getDistributionLabel(app.distributionType);
+const appJsonLd = buildSoftwareApplicationJsonLd(app);
+---
+
+<div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+  <Breadcrumbs
+    items={[
+      { name: 'Home', url: '/' },
+      { name: sectionLabel, url: sectionHref },
+      ...(categoryObj ? [{ name: categoryObj.name, url: `/categories/${categoryObj.slug}/` }] : []),
+      { name: app.name, url: app.seo.canonicalPath },
+    ]}
+  />
+
+  <!-- Hero Summary Card -->
+  <section class="rounded-3xl border border-slate-200 bg-white p-5 shadow-xs sm:p-8 dark:border-slate-800 dark:bg-slate-900">
+    <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+      <div class="flex items-start gap-4 sm:gap-6">
+        <img
+          src={app.icon}
+          alt={`${app.name} Android icon`}
+          width="88"
+          height="88"
+          class="h-20 w-20 shrink-0 rounded-3xl border border-slate-100 object-cover shadow-sm sm:h-24 sm:w-24 dark:border-slate-800"
+        />
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <span
+              class={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold ${
+                app.distributionType === 'official'
+                  ? 'bg-emerald-50 text-[#16A34A] dark:bg-emerald-950/70 dark:text-emerald-300'
+                  : app.distributionType === 'open-source'
+                    ? 'bg-sky-50 text-sky-700 dark:bg-sky-950/70 dark:text-sky-300'
+                    : 'bg-orange-50 text-[#F97316] dark:bg-orange-950/70 dark:text-orange-300'
+              }`}
+            >
+              {app.distributionType === 'official' && <ShieldCheck class="h-3.5 w-3.5" />}
+              {app.distributionType === 'open-source' && <Code2 class="h-3.5 w-3.5" />}
+              {app.distributionType === 'authorized-mod' && <CheckCircle2 class="h-3.5 w-3.5" />}
+              {distLabel}
+            </span>
+            <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+              Verified v{app.verifiedVersion}
+            </span>
+          </div>
+
+          <h1 class="mt-2 text-2xl font-extrabold tracking-tight text-[#0F172A] sm:text-3xl dark:text-white">
+            {app.name}
+          </h1>
+          <p class="mt-1 text-sm text-[#64748B] dark:text-slate-400">
+            By <span class="font-medium text-[#0F172A] dark:text-slate-200">{app.developer}</span>
+            {categoryObj && (
+              <>
+                {' · '}
+                <a href={`/categories/${categoryObj.slug}/`} class="text-[#16A34A] hover:underline dark:text-[#22C55E]">
+                  {categoryObj.name}
+                </a>
+              </>
+            )}
+          </p>
+          <p class="mt-2 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
+            {app.shortSummary}
+          </p>
+        </div>
+      </div>
+
+      <div class="flex shrink-0 flex-col gap-2.5 sm:flex-row md:flex-col">
+        <a
+          href={app.downloadUrl}
+          target="_blank"
+          rel="noopener noreferrer nofollow"
+          class="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#16A34A] px-6 py-3.5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-[#15803D] focus:outline-none focus:ring-2 focus:ring-[#16A34A]/40"
+        >
+          <Download class="h-4 w-4" />
+          {app.downloadLabel}
+          <ExternalLink class="h-3.5 w-3.5 opacity-80" />
+        </a>
+        {app.officialWebsite && (
+          <a
+            href={app.officialWebsite}
+            target="_blank"
+            rel="noopener noreferrer nofollow"
+            class="inline-flex items-center justify-center gap-1.5 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+          >
+            Official Developer Website
+            <ExternalLink class="h-3 w-3" />
+          </a>
+        )}
+      </div>
+    </div>
+
+    <!-- Clear Distinction Banner -->
+    <div class="mt-6 rounded-2xl border border-slate-200/80 bg-slate-50 p-4 text-xs leading-relaxed text-[#64748B] dark:border-slate-800 dark:bg-slate-950/60 dark:text-slate-400">
+      <strong class="text-[#0F172A] dark:text-slate-200">Distribution Transparency:</strong>{' '}
+      {app.distributionType === 'official'
+        ? `This listing links directly to the official ${app.developer} release (${app.officialSource}). APKORA never alters or repackages official binaries.`
+        : app.distributionType === 'open-source'
+          ? `This is an open-source application (${app.license}) linked directly to its verified developer repository or F-Droid build.`
+          : `This is an authorized, open-source community fork (${app.license}) distributed by ${app.developer}, distinct from the upstream project.`}
+      {' '}Last verified: <time datetime={app.lastVerifiedDate}>{formatDate(app.lastVerifiedDate)}</time>.
+    </div>
+  </section>
+
+  <div class="mt-8 grid gap-8 lg:grid-cols-3">
+    <!-- Main Left Column -->
+    <div class="space-y-8 lg:col-span-2">
+      <!-- Overview -->
+      <section class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="flex items-center gap-2 text-xl font-bold text-[#0F172A] dark:text-white">
+          <Info class="h-5 w-5 text-[#16A34A]" />
+          About {app.name}
+        </h2>
+        <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+          {app.description}
+        </p>
+
+        <h3 class="mt-6 text-base font-bold text-[#0F172A] dark:text-white">Key Features</h3>
+        <ul class="mt-3 grid gap-2.5 sm:grid-cols-2">
+          {app.features.map((feat) => (
+            <li class="flex items-start gap-2 rounded-xl bg-slate-50 p-3 text-sm text-slate-700 dark:bg-slate-800/60 dark:text-slate-200">
+              <CheckCircle2 class="mt-0.5 h-4 w-4 shrink-0 text-[#16A34A]" />
+              <span>{feat}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <!-- What's New -->
+      {app.whatsNew && (
+        <section class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-xl font-bold text-[#0F172A] dark:text-white">
+            What's New in v{app.verifiedVersion}
+          </h2>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            {app.whatsNew}
+          </p>
+        </section>
+      )}
+
+      <!-- Installation Instructions -->
+      <section class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="text-xl font-bold text-[#0F172A] dark:text-white">
+          Android Installation Instructions
+        </h2>
+        <ol class="mt-4 space-y-3">
+          {app.installationSteps.map((step, i) => (
+            <li class="flex items-start gap-3 text-sm text-slate-600 dark:text-slate-300">
+              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-xs font-bold text-[#16A34A] dark:bg-emerald-950 dark:text-[#22C55E]">
+                {i + 1}
+              </span>
+              <span class="pt-0.5">{step}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <!-- Version History -->
+      {app.versionHistory.length > 0 && (
+        <section class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="flex items-center gap-2 text-xl font-bold text-[#0F172A] dark:text-white">
+            <History class="h-5 w-5 text-[#16A34A]" />
+            Verified Version History
+          </h2>
+          <div class="mt-4 divide-y divide-slate-100 dark:divide-slate-800">
+            {app.versionHistory.map((ver) => (
+              <div class="py-3.5 first:pt-0 last:pb-0">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-semibold text-[#0F172A] dark:text-white">
+                    v{ver.version}
+                  </span>
+                  <span class="text-xs text-[#64748B] dark:text-slate-400">
+                    {formatDate(ver.releaseDate)} · {ver.source}
+                  </span>
+                </div>
+                {ver.changelog && (
+                  <p class="mt-1 text-sm text-slate-600 dark:text-slate-300">{ver.changelog}</p>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <!-- FAQs -->
+      {app.faqs.length > 0 && (
+        <section class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="flex items-center gap-2 text-xl font-bold text-[#0F172A] dark:text-white">
+            <HelpCircle class="h-5 w-5 text-[#16A34A]" />
+            Frequently Asked Questions
+          </h2>
+          <dl class="mt-4 space-y-4">
+            {app.faqs.map((faq) => (
+              <div class="rounded-2xl bg-slate-50 p-4 dark:bg-slate-800/60">
+                <dt class="text-sm font-bold text-[#0F172A] dark:text-white">{faq.question}</dt>
+                <dd class="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                  {faq.answer}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
+    </div>
+
+    <!-- Sidebar Information Table -->
+    <aside class="space-y-6">
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="text-lg font-bold text-[#0F172A] dark:text-white">Application Details</h2>
+        <dl class="mt-4 divide-y divide-slate-100 text-sm dark:divide-slate-800">
+          <div class="flex justify-between gap-4 py-2.5">
+            <dt class="text-[#64748B] dark:text-slate-400">Package ID</dt>
+            <dd class="truncate font-mono text-xs font-medium text-[#0F172A] dark:text-slate-200">
+              {app.packageName}
+            </dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2.5">
+            <dt class="text-[#64748B] dark:text-slate-400">Verified Version</dt>
+            <dd class="font-semibold text-[#0F172A] dark:text-slate-200">v{app.verifiedVersion}</dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2.5">
+            <dt class="flex items-center gap-1.5 text-[#64748B] dark:text-slate-400">
+              <Smartphone class="h-3.5 w-3.5" /> Android
+            </dt>
+            <dd class="font-medium text-[#0F172A] dark:text-slate-200">{app.androidRequirement}</dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2.5">
+            <dt class="flex items-center gap-1.5 text-[#64748B] dark:text-slate-400">
+              <Cpu class="h-3.5 w-3.5" /> Architecture
+            </dt>
+            <dd class="text-right font-medium text-[#0F172A] dark:text-slate-200">
+              {app.architecture.join(', ')}
+            </dd>
+          </div>
+          {app.fileSize && (
+            <div class="flex justify-between gap-4 py-2.5">
+              <dt class="text-[#64748B] dark:text-slate-400">File Size</dt>
+              <dd class="font-medium text-[#0F172A] dark:text-slate-200">{app.fileSize}</dd>
+            </div>
+          )}
+          <div class="flex justify-between gap-4 py-2.5">
+            <dt class="text-[#64748B] dark:text-slate-400">License</dt>
+            <dd class="text-right font-medium text-[#0F172A] dark:text-slate-200">{app.license}</dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2.5">
+            <dt class="flex items-center gap-1.5 text-[#64748B] dark:text-slate-400">
+              <Calendar class="h-3.5 w-3.5" /> Updated
+            </dt>
+            <dd class="font-medium text-[#0F172A] dark:text-slate-200">
+              {formatDate(app.updatedDate)}
+            </dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2.5">
+            <dt class="text-[#64748B] dark:text-slate-400">Last Verified</dt>
+            <dd class="font-medium text-[#16A34A] dark:text-[#22C55E]">
+              {formatDate(app.lastVerifiedDate)}
+            </dd>
+          </div>
+        </dl>
+
+        <div class="mt-5 space-y-2 border-t border-slate-100 pt-4 text-xs text-[#64748B] dark:border-slate-800 dark:text-slate-400">
+          <p><strong>Source Attribution:</strong> {app.sourceAttribution}</p>
+          {app.repositoryUrl && (
+            <p>
+              <strong>Source Code:</strong>{' '}
+              <a
+                href={app.repositoryUrl}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                class="text-[#16A34A] hover:underline"
+              >
+                Official Repository
+              </a>
+            </p>
+          )}
+        </div>
+      </div>
+
+      {alternativeApps.length > 0 && (
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-lg font-bold text-[#0F172A] dark:text-white">Similar Alternatives</h2>
+          <div class="mt-4 space-y-3">
+            {alternativeApps.map((alt) => (
+              <a
+                href={alt.seo.canonicalPath}
+                class="flex items-center gap-3 rounded-2xl border border-slate-100 p-3 hover:border-[#16A34A]/40 hover:bg-slate-50 dark:border-slate-800 dark:hover:bg-slate-800/60"
+              >
+                <img src={alt.icon} alt={alt.name} width="40" height="40" class="h-10 w-10 rounded-xl" />
+                <div class="min-w-0 flex-1">
+                  <div class="truncate text-sm font-semibold text-[#0F172A] dark:text-white">{alt.name}</div>
+                  <div class="truncate text-xs text-[#64748B] dark:text-slate-400">v{alt.verifiedVersion} · {alt.developer}</div>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
+    </aside>
+  </div>
+
+  <!-- Related Applications -->
+  {relatedApps.length > 0 && (
+    <section class="mt-12">
+      <h2 class="text-xl font-bold text-[#0F172A] dark:text-white">Related Applications</h2>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {relatedApps.map((rel) => (
+          <AppCard app={rel} categoryName={categoryMap.get(rel.category)} />
+        ))}
+      </div>
+    </section>
+  )}
+</div>
+
+<script type="application/ld+json" set:html={JSON.stringify(appJsonLd)} />

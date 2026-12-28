@@ -1,0 +1,100 @@
+{
+  "id": "ch.protonvpn.android",
+  "slug": "proton-vpn",
+  "packageName": "ch.protonvpn.android",
+  "name": "Proton VPN",
+  "developer": "Proton AG",
+  "section": "apps",
+  "category": "security-privacy",
+  "distributionType": "open-source",
+  "description": "Proton VPN is an open-source, independently audited VPN client for Android developed by the creators of Proton Mail. It uses WireGuard and OpenVPN protocols with strict no-logs policies and open-source Android client code.",
+  "shortSummary": "Open-source, audited VPN for Android with WireGuard support and strict no-logs architecture.",
+  "features": [
+    "Open-source Android application with public security audits",
+    "WireGuard and OpenVPN protocol support",
+    "Kill switch and Always-on VPN integration",
+    "Split tunneling for per-app routing control",
+    "Free tier with no data caps or advertisements"
+  ],
+  "verifiedVersion": "5.22.38.0",
+  "mentionedVersion": "6.24.5.0",
+  "versionHistory": [
+    {
+      "version": "5.22.38.0",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 5.22.38.0 from F-Droid.",
+      "androidRequirement": "8.0+",
+      "fileSize": "48 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "5.7.92.0",
+      "releaseDate": "2026-12-18",
+      "changelog": "Improved WireGuard handshake recovery on mobile networks.",
+      "androidRequirement": "8.0+",
+      "fileSize": "48 MB",
+      "source": "GitHub Official Releases",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "8.0+",
+  "architecture": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "fileSize": "48 MB",
+  "icon": "/icons/apps/proton-vpn.svg",
+  "screenshots": [],
+  "officialWebsite": "https://protonvpn.com/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=ch.protonvpn.android",
+  "repositoryUrl": "https://github.com/ProtonVPN/android-app",
+  "downloadUrl": "https://github.com/ProtonVPN/android-app/releases",
+  "downloadLabel": "Official GitHub & Play Releases",
+  "officialSource": "Proton AG / GitHub",
+  "license": "GPL-3.0",
+  "whatsNew": "Improved WireGuard connection stability when switching between Wi-Fi and cellular networks.",
+  "installationSteps": [
+    "Download from the official ProtonVPN GitHub Releases page or Google Play Store.",
+    "Verify the APK signature or install directly via Google Play.",
+    "Sign in with your Proton account and enable Always-on VPN in Android network settings."
+  ],
+  "faqs": [
+    {
+      "question": "Is Proton VPN open-source on Android?",
+      "answer": "Yes. Proton VPN's Android client source code is published under GPL-3.0 on GitHub."
+    }
+  ],
+  "relatedSlugs": [
+    "signal",
+    "bitwarden",
+    "firefox"
+  ],
+  "alternativeSlugs": [
+    "signal",
+    "firefox"
+  ],
+  "featured": true,
+  "trending": true,
+  "editorialPick": true,
+  "editorialNote": "Audited open-source VPN with a genuinely usable free tier.",
+  "sourceAttribution": "Official Proton AG repository and Google Play listing.",
+  "sourceMessageId": "18441",
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "Proton VPN APK for Android – Open-Source & Official Download | APKORA",
+    "description": "Learn about Proton VPN for Android, its open-source GPL-3.0 client, WireGuard support, compatibility, and official download sources.",
+    "keywords": [
+      "Proton VPN APK",
+      "Proton VPN Android",
+      "open-source VPN Android"
+    ],
+    "canonicalPath": "/apps/proton-vpn/",
+    "noindex": false
+  }
+}

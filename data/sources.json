@@ -1,0 +1,35 @@
+{
+  "discoverySources": [
+    {
+      "id": "getmodpcs",
+      "name": "Getmodpcs",
+      "type": "telegram-public-preview",
+      "url": "https://t.me/s/Getmodpcs",
+      "trustLevel": "untrusted-discovery",
+      "notes": "Public Telegram channel used strictly for discovering app names and version mentions. Claims are never trusted without official verification."
+    }
+  ],
+  "officialEnrichmentSources": [
+    {
+      "id": "fdroid",
+      "name": "F-Droid Official Repository",
+      "type": "api",
+      "url": "https://f-droid.org/api/v1/packages/",
+      "trustLevel": "verified-open-source"
+    },
+    {
+      "id": "github",
+      "name": "GitHub Releases",
+      "type": "api",
+      "url": "https://api.github.com/repos/",
+      "trustLevel": "verified-developer"
+    },
+    {
+      "id": "google-play",
+      "name": "Google Play Store",
+      "type": "reference",
+      "url": "https://play.google.com/store/apps/details?id=",
+      "trustLevel": "verified-store"
+    }
+  ]
+}

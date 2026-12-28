@@ -1,0 +1,94 @@
+{
+  "id": "app.organicmaps",
+  "slug": "organic-maps",
+  "packageName": "app.organicmaps",
+  "name": "Organic Maps",
+  "developer": "Organic Maps OÜ",
+  "section": "mods",
+  "category": "open-source-forks",
+  "distributionType": "open-source",
+  "description": "Organic Maps is a privacy-focused, community-maintained open-source fork of Maps.me using OpenStreetMap data for fast offline turn-by-turn navigation, hiking trails, and cycling routes with zero tracking.",
+  "shortSummary": "Privacy-first offline GPS maps and turn-by-turn navigation powered by OpenStreetMap.",
+  "features": [
+    "Detailed offline maps with contour lines, cycling routes, and hiking trails",
+    "Turn-by-turn voice navigation without cellular data",
+    "Zero ads, zero tracking, and zero background battery drain",
+    "Community-driven OpenStreetMap updates"
+  ],
+  "verifiedVersion": "2026.12.23-1-FDroid",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "2026.12.23-1-FDroid",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 2026.12.23-1-FDroid from F-Droid.",
+      "androidRequirement": "5.0+",
+      "fileSize": "76 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "2026.12.1",
+      "releaseDate": "2026-12-17",
+      "changelog": "Updated OpenStreetMap world data and Android Auto stability fixes.",
+      "androidRequirement": "5.0+",
+      "fileSize": "76 MB",
+      "source": "F-Droid / GitHub Official",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "5.0+",
+  "architecture": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "fileSize": "76 MB",
+  "icon": "/icons/apps/organic-maps.svg",
+  "screenshots": [],
+  "officialWebsite": "https://organicmaps.app/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=app.organicmaps",
+  "repositoryUrl": "https://github.com/organicmaps/organicmaps",
+  "downloadUrl": "https://organicmaps.app/",
+  "downloadLabel": "Official Organic Maps & F-Droid",
+  "officialSource": "Organic Maps / F-Droid",
+  "license": "Apache-2.0",
+  "whatsNew": "Fresh December OpenStreetMap dataset and Android Auto dark-mode contrast improvements.",
+  "installationSteps": [
+    "Install Organic Maps from organicmaps.app, F-Droid, or Google Play.",
+    "Download your country or region map over Wi-Fi for offline use.",
+    "Use offline search and turn-by-turn routing anywhere without data."
+  ],
+  "faqs": [
+    {
+      "question": "Does Organic Maps require mobile data?",
+      "answer": "No. Once you download a region map, search, routing, and voice navigation work completely offline."
+    }
+  ],
+  "relatedSlugs": [
+    "fossify-gallery",
+    "proton-vpn"
+  ],
+  "alternativeSlugs": [],
+  "featured": false,
+  "trending": true,
+  "editorialPick": true,
+  "editorialNote": "Fastest offline OpenStreetMap navigator with zero telemetry.",
+  "sourceAttribution": "Official Organic Maps website and GitHub repository.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "Organic Maps APK for Android – Offline Open-Source Maps | APKORA",
+    "description": "Download Organic Maps for Android from official sources. Offline GPS navigation and hiking maps powered by OpenStreetMap with zero tracking.",
+    "keywords": [
+      "Organic Maps APK",
+      "offline maps Android",
+      "open-source GPS navigation"
+    ],
+    "canonicalPath": "/mods/organic-maps/",
+    "noindex": false
+  }
+}

@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AppCard from '../../components/AppCard.astro';
+import { loadCategories, loadSectionRecords } from '../../lib/catalog';
+import { buildItemListJsonLd } from '../../lib/seo/metadata';
+
+const apps = loadSectionRecords('apps');
+const categories = loadCategories();
+const categoryMap = new Map(categories.map((c) => [c.slug, c.name]));
+const jsonLd = buildItemListJsonLd('Verified Android Apps', apps);
+---
+
+<BaseLayout
+  title="Verified Android Apps – Official APKs & Open-Source Software | APKORA"
+  description="Browse verified Android applications with official developer downloads, Android compatibility details, and transparent version history."
+  canonicalPath="/apps/"
+  jsonLd={jsonLd}
+>
+  <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+    <Breadcrumbs items={[{ name: 'Home', url: '/' }, { name: 'Apps', url: '/apps/' }]} />
+    <div class="mb-6">
+      <h1 class="text-3xl font-extrabold tracking-tight text-[#0F172A] dark:text-white">
+        Verified Android Apps
+      </h1>
+      <p class="mt-2 text-sm text-[#64748B] dark:text-slate-400">
+        {apps.length} verified applications linked to official developer releases and open-source repositories.
+      </p>
+    </div>
+
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {apps.map((app) => (
+        <AppCard app={app} categoryName={categoryMap.get(app.category)} />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

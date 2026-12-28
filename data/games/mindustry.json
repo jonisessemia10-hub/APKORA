@@ -1,0 +1,96 @@
+{
+  "id": "io.anuke.mindustry",
+  "slug": "mindustry",
+  "packageName": "io.anuke.mindustry",
+  "name": "Mindustry",
+  "developer": "Anuken",
+  "section": "games",
+  "category": "strategy-games",
+  "distributionType": "open-source",
+  "description": "Mindustry is an open-source hybrid tower-defense and factory-automation strategy game for Android. Build elaborate supply chains of conveyor belts to feed ammo into turrets and defend your core across two campaigns.",
+  "shortSummary": "Open-source factory-building and tower-defense strategy game with cross-platform multiplayer.",
+  "features": [
+    "Deep resource logistics, conveyor belts, and power grids",
+    "Two full planetary campaigns (Serpulo and Erekir)",
+    "Cross-platform co-op and PvP multiplayer",
+    "Built-in map editor and custom logic processors"
+  ],
+  "verifiedVersion": "8-fdroid-160.9",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "8-fdroid-160.9",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 8-fdroid-160.9 from F-Droid.",
+      "androidRequirement": "5.0+",
+      "fileSize": "85 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "146",
+      "releaseDate": "2026-11-28",
+      "changelog": "Campaign balance adjustments and Android touch UI polish.",
+      "androidRequirement": "5.0+",
+      "fileSize": "85 MB",
+      "source": "F-Droid / GitHub Official",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "5.0+",
+  "architecture": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "fileSize": "85 MB",
+  "icon": "/icons/apps/mindustry.svg",
+  "screenshots": [],
+  "officialWebsite": "https://mindustrygame.github.io/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=io.anuke.mindustry",
+  "repositoryUrl": "https://github.com/Anuken/Mindustry",
+  "downloadUrl": "https://github.com/Anuken/Mindustry/releases",
+  "downloadLabel": "Official GitHub & F-Droid Releases",
+  "officialSource": "Anuken / GitHub / F-Droid",
+  "license": "GPL-3.0",
+  "whatsNew": "Touch-control responsiveness improvements and multiplayer server browser fixes.",
+  "installationSteps": [
+    "Download Mindustry from F-Droid, GitHub Releases, or Google Play.",
+    "Install the APK and launch the Serpulo tutorial sector.",
+    "Optionally connect to community multiplayer servers."
+  ],
+  "faqs": [
+    {
+      "question": "Is Mindustry completely free on Android?",
+      "answer": "Yes. Mindustry is open-source (GPL-3.0) and free to download from F-Droid, GitHub, and Google Play without ads or microtransactions."
+    }
+  ],
+  "relatedSlugs": [
+    "unciv",
+    "shattered-pixel-dungeon"
+  ],
+  "alternativeSlugs": [
+    "unciv"
+  ],
+  "featured": true,
+  "trending": true,
+  "editorialPick": true,
+  "editorialNote": "One of the deepest, ad-free open-source strategy games on Android.",
+  "sourceAttribution": "Official Anuken GitHub repository and F-Droid package.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "Mindustry APK for Android – Open-Source Strategy Game | APKORA",
+    "description": "Download Mindustry for Android from official GitHub and F-Droid releases. Factory automation meets tower defense with zero ads.",
+    "keywords": [
+      "Mindustry APK",
+      "Mindustry Android",
+      "open-source Android strategy game"
+    ],
+    "canonicalPath": "/games/mindustry/",
+    "noindex": false
+  }
+}

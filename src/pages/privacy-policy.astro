@@ -1,0 +1,31 @@
+---
+import InfoPageLayout from '../components/InfoPageLayout.astro';
+---
+
+<InfoPageLayout
+  title="Privacy Policy | APKORA"
+  description="APKORA privacy policy covering static site delivery, optional analytics, and zero user account tracking."
+  canonicalPath="/privacy-policy/"
+  heading="Privacy Policy"
+>
+  <p>
+    APKORA is a static, read-only Android application directory. We do not require user accounts,
+    do not sell personal data, and do not store user-uploaded files.
+  </p>
+  <h2 class="pt-2 text-lg font-bold text-[#0F172A] dark:text-white">Local Preferences</h2>
+  <p>
+    Your dark/light theme preference is stored locally in your browser via{' '}
+    <code>localStorage</code> and is never transmitted to our servers.
+  </p>
+  <h2 class="pt-2 text-lg font-bold text-[#0F172A] dark:text-white">Analytics &amp; Hosting</h2>
+  <p>
+    Static assets are served over HTTPS via Firebase Hosting. If Google Analytics 4 is enabled by
+    the site administrator, standard aggregated page-view telemetry is collected in accordance with
+    Google's privacy terms.
+  </p>
+  <h2 class="pt-2 text-lg font-bold text-[#0F172A] dark:text-white">External Links</h2>
+  <p>
+    Download buttons link directly to third-party official developer websites, GitHub Releases,
+    F-Droid, or Google Play. Those external destinations are governed by their own privacy policies.
+  </p>
+</InfoPageLayout>

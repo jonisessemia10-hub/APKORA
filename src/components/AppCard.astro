@@ -1,0 +1,78 @@
+---
+import { ArrowRight, CheckCircle2, Code2, ShieldCheck } from 'lucide-astro';
+import type { AppRecord } from '../lib/schema';
+import { formatDate, getDistributionLabel } from '../lib/utils';
+
+interface Props {
+  app: AppRecord;
+  categoryName?: string;
+}
+
+const { app, categoryName } = Astro.props;
+const distLabel = getDistributionLabel(app.distributionType);
+
+const badgeClasses =
+  app.distributionType === 'official'
+    ? 'bg-emerald-50 text-[#16A34A] border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800'
+    : app.distributionType === 'open-source'
+      ? 'bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/60 dark:text-sky-300 dark:border-sky-800'
+      : 'bg-orange-50 text-[#F97316] border-orange-200 dark:bg-orange-950/60 dark:text-orange-300 dark:border-orange-800';
+---
+
+<article class="app-card-hover group flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-4 shadow-xs hover:border-[#16A34A]/40 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
+  <div>
+    <div class="flex items-start gap-3.5">
+      <a href={app.seo.canonicalPath} class="shrink-0" tabindex="-1" aria-hidden="true">
+        <img
+          src={app.icon}
+          alt={`${app.name} Android app icon`}
+          width="56"
+          height="56"
+          loading="lazy"
+          decoding="async"
+          class="h-14 w-14 rounded-2xl border border-slate-100 object-cover shadow-xs dark:border-slate-800"
+        />
+      </a>
+      <div class="min-w-0 flex-1">
+        <div class="flex items-start justify-between gap-2">
+          <h3 class="truncate text-base font-semibold text-[#0F172A] group-hover:text-[#16A34A] dark:text-white dark:group-hover:text-[#22C55E]">
+            <a href={app.seo.canonicalPath}>{app.name}</a>
+          </h3>
+        </div>
+        <p class="truncate text-xs text-[#64748B] dark:text-slate-400">{app.developer}</p>
+        <div class="mt-2 flex flex-wrap items-center gap-1.5">
+          <span
+            class={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium ${badgeClasses}`}
+          >
+            {app.distributionType === 'official' && <ShieldCheck class="h-3 w-3" />}
+            {app.distributionType === 'open-source' && <Code2 class="h-3 w-3" />}
+            {app.distributionType === 'authorized-mod' && <CheckCircle2 class="h-3 w-3" />}
+            {distLabel}
+          </span>
+          <span class="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+            v{app.verifiedVersion}
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <p class="mt-3 line-clamp-2 text-xs leading-relaxed text-[#64748B] dark:text-slate-400">
+      {app.shortSummary}
+    </p>
+  </div>
+
+  <div class="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs text-[#64748B] dark:border-slate-800 dark:text-slate-400">
+    <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+      {categoryName && <span class="font-medium text-slate-700 dark:text-slate-300">{categoryName}</span>}
+      {app.fileSize && <span>{app.fileSize}</span>}
+      <span>{formatDate(app.updatedDate)}</span>
+    </div>
+    <a
+      href={app.seo.canonicalPath}
+      class="inline-flex shrink-0 items-center gap-1 font-semibold text-[#16A34A] hover:text-[#15803D] dark:text-[#22C55E]"
+    >
+      View
+      <ArrowRight class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+    </a>
+  </div>
+</article>

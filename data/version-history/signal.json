@@ -1,0 +1,24 @@
+{
+  "slug": "signal",
+  "packageName": "org.thoughtcrime.securesms",
+  "versions": [
+    {
+      "version": "8.39.5",
+      "releaseDate": "2026-12-16",
+      "changelog": "Official GitHub release 8.39.5.",
+      "androidRequirement": "5.0+",
+      "fileSize": "68 MB",
+      "source": "GitHub Releases",
+      "verified": true
+    },
+    {
+      "version": "7.28.3",
+      "releaseDate": "2026-12-22",
+      "changelog": "Call quality enhancements and backup verification updates.",
+      "androidRequirement": "5.0+",
+      "fileSize": "68 MB",
+      "source": "Signal Official Website / GitHub",
+      "verified": true
+    }
+  ]
+}

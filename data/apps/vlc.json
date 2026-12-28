@@ -1,0 +1,98 @@
+{
+  "id": "org.videolan.vlc",
+  "slug": "vlc",
+  "packageName": "org.videolan.vlc",
+  "name": "VLC for Android",
+  "developer": "VideoLAN",
+  "section": "apps",
+  "category": "media-video",
+  "distributionType": "open-source",
+  "description": "VLC for Android is a free, open-source cross-platform multimedia player from VideoLAN that plays virtually any local video or audio file, network stream, or DVD ISO without requiring external codec packs.",
+  "shortSummary": "Free, open-source Android media player supporting MKV, MP4, FLAC, subtitles, and network streams.",
+  "features": [
+    "Plays MKV, MP4, AVI, MOV, Ogg, FLAC, TS, M2TS, Wv, and AAC natively",
+    "Hardware-accelerated decoding and multi-track audio/subtitle support",
+    "Picture-in-Picture, gesture controls, and Android TV support",
+    "Zero ads, zero tracking, and zero in-app purchases"
+  ],
+  "verifiedVersion": "3.7.2",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "3.7.2",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 3.7.2 from F-Droid.",
+      "androidRequirement": "5.0+",
+      "fileSize": "39 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "3.6.3",
+      "releaseDate": "2026-12-10",
+      "changelog": "Updated libVLC decoder and Android 15 media session improvements.",
+      "androidRequirement": "5.0+",
+      "fileSize": "39 MB",
+      "source": "VideoLAN Official / F-Droid",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "5.0+",
+  "architecture": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "fileSize": "39 MB",
+  "icon": "/icons/apps/vlc.svg",
+  "screenshots": [],
+  "officialWebsite": "https://www.videolan.org/vlc/download-android.html",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.videolan.vlc",
+  "repositoryUrl": "https://code.videolan.org/videolan/vlc-android",
+  "downloadUrl": "https://www.videolan.org/vlc/download-android.html",
+  "downloadLabel": "Official VideoLAN Download",
+  "officialSource": "VideoLAN / F-Droid",
+  "license": "GPL-2.0-or-later",
+  "whatsNew": "Improved subtitle rendering and Android 15 playback controls.",
+  "installationSteps": [
+    "Visit the official VideoLAN Android download page or Google Play.",
+    "Choose the APK matching your device ABI (arm64-v8a for modern phones) or install from F-Droid.",
+    "Allow storage/media permissions to scan local video and audio libraries."
+  ],
+  "faqs": [
+    {
+      "question": "Does VLC for Android contain ads?",
+      "answer": "No. VLC is completely free and open-source software maintained by VideoLAN with no advertisements or telemetry."
+    }
+  ],
+  "relatedSlugs": [
+    "newpipe",
+    "fossify-gallery"
+  ],
+  "alternativeSlugs": [
+    "newpipe"
+  ],
+  "featured": true,
+  "trending": true,
+  "editorialPick": true,
+  "editorialNote": "Gold-standard open-source media player for Android phones, tablets, and TV.",
+  "sourceAttribution": "Official VideoLAN project and F-Droid package metadata.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "VLC for Android APK – Open-Source Media Player | APKORA",
+    "description": "Download VLC for Android from official VideoLAN and F-Droid sources. Supports MKV, FLAC, subtitles, and network streams with zero ads.",
+    "keywords": [
+      "VLC APK",
+      "VLC for Android",
+      "open-source video player Android"
+    ],
+    "canonicalPath": "/apps/vlc/",
+    "noindex": false
+  }
+}

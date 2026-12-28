@@ -1,0 +1,95 @@
+{
+  "id": "com.shatteredpixel.shatteredpixeldungeon",
+  "slug": "shattered-pixel-dungeon",
+  "packageName": "com.shatteredpixel.shatteredpixeldungeon",
+  "name": "Shattered Pixel Dungeon",
+  "developer": "Shattered Pixel",
+  "section": "games",
+  "category": "roguelike-rpg",
+  "distributionType": "open-source",
+  "description": "Shattered Pixel Dungeon is an open-source traditional roguelike RPG for Android featuring procedurally generated dungeon floors, 5 playable hero classes, 150+ items, and deep turn-based tactical combat.",
+  "shortSummary": "Open-source turn-based roguelike RPG with procedurally generated dungeons and 5 hero classes.",
+  "features": [
+    "Five distinct playable heroes with unique subclasses",
+    "Procedurally generated levels, enemies, traps, and loot",
+    "Zero ads, zero energy timers, and offline playability",
+    "Regular content updates and open-source GPL-3.0 codebase"
+  ],
+  "verifiedVersion": "4.0.4",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "4.0.4",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 4.0.4 from F-Droid.",
+      "androidRequirement": "5.0+",
+      "fileSize": "22 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "3.0.1",
+      "releaseDate": "2026-12-08",
+      "changelog": "Hero balance adjustments and Android 15 edge-to-edge display support.",
+      "androidRequirement": "5.0+",
+      "fileSize": "22 MB",
+      "source": "GitHub Official / F-Droid",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "5.0+",
+  "architecture": [
+    "universal"
+  ],
+  "fileSize": "22 MB",
+  "icon": "/icons/apps/shattered-pixel-dungeon.svg",
+  "screenshots": [],
+  "officialWebsite": "https://shatteredpixel.com/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.shatteredpixel.shatteredpixeldungeon",
+  "repositoryUrl": "https://github.com/00-Evan/shattered-pixel-dungeon",
+  "downloadUrl": "https://github.com/00-Evan/shattered-pixel-dungeon/releases",
+  "downloadLabel": "Official GitHub & F-Droid Releases",
+  "officialSource": "Shattered Pixel / GitHub",
+  "license": "GPL-3.0",
+  "whatsNew": "Edge-to-edge Android 15 rendering support and bug fixes.",
+  "installationSteps": [
+    "Install from F-Droid, GitHub Releases, or Google Play.",
+    "Launch offline and pick your starting hero class.",
+    "Read the in-game Adventurer's Guide for combat tips."
+  ],
+  "faqs": [
+    {
+      "question": "Does Shattered Pixel Dungeon work offline?",
+      "answer": "Yes. It is 100% playable offline with no internet connection required."
+    }
+  ],
+  "relatedSlugs": [
+    "mindustry",
+    "unciv"
+  ],
+  "alternativeSlugs": [
+    "mindustry"
+  ],
+  "featured": false,
+  "trending": true,
+  "editorialPick": true,
+  "editorialNote": "Classic, endlessly replayable roguelike RPG with zero monetization gimmicks.",
+  "sourceAttribution": "Official Shattered Pixel GitHub repository and F-Droid package.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "Shattered Pixel Dungeon APK – Open-Source Roguelike RPG | APKORA",
+    "description": "Download Shattered Pixel Dungeon for Android from official GitHub and F-Droid sources. Turn-based roguelike RPG with zero ads.",
+    "keywords": [
+      "Shattered Pixel Dungeon APK",
+      "Android roguelike RPG",
+      "open-source Android game"
+    ],
+    "canonicalPath": "/games/shattered-pixel-dungeon/",
+    "noindex": false
+  }
+}

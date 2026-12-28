@@ -1,0 +1,24 @@
+{
+  "slug": "firefox",
+  "packageName": "org.mozilla.firefox",
+  "versions": [
+    {
+      "version": "components-v125.3.0",
+      "releaseDate": "2024-04-29",
+      "changelog": "Official GitHub release components-v125.3.0.",
+      "androidRequirement": "5.0+",
+      "fileSize": "95 MB",
+      "source": "GitHub Releases",
+      "verified": true
+    },
+    {
+      "version": "134.0.1",
+      "releaseDate": "2026-12-19",
+      "changelog": "Security patches and GeckoView rendering performance updates.",
+      "androidRequirement": "5.0+",
+      "fileSize": "95 MB",
+      "source": "Mozilla Official / GitHub",
+      "verified": true
+    }
+  ]
+}

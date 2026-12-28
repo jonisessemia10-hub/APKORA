@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AppDetailView from '../../components/AppDetailView.astro';
+import { loadSectionRecords } from '../../lib/catalog';
+
+export function getStaticPaths() {
+  const mods = loadSectionRecords('mods');
+  return mods.map((app) => ({
+    params: { slug: app.slug },
+    props: { app },
+  }));
+}
+
+const { app } = Astro.props;
+---
+
+<BaseLayout
+  title={app.seo.title}
+  description={app.seo.description}
+  canonicalPath={app.seo.canonicalPath}
+  noindex={app.seo.noindex}
+  ogType="article"
+  ogImage={app.icon}
+>
+  <AppDetailView app={app} />
+</BaseLayout>

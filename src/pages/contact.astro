@@ -1,0 +1,34 @@
+---
+import InfoPageLayout from '../components/InfoPageLayout.astro';
+---
+
+<InfoPageLayout
+  title="Contact Us | APKORA"
+  description="How to reach the APKORA maintainers for catalog corrections, developer inquiries, or technical feedback."
+  canonicalPath="/contact/"
+  heading="Contact Us"
+>
+  <p>
+    APKORA is maintained as an open, automated Android application directory. We do not use
+    unmonitored web forms.
+  </p>
+  <h2 class="pt-2 text-lg font-bold text-[#0F172A] dark:text-white">How to Reach Us</h2>
+  <ul class="list-disc space-y-2 pl-5">
+    <li>
+      <strong>Catalog Updates &amp; Bug Reports:</strong> Open an issue or pull request in the
+      project's GitHub repository.
+    </li>
+    <li>
+      <strong>Developer &amp; Publisher Verification:</strong> Developers who wish to update official
+      links or metadata can submit a verification request via GitHub Issues referencing their
+      Android package ID.
+    </li>
+    <li>
+      <strong>Copyright &amp; DMCA Notices:</strong> Please review our{' '}
+      <a href="/dmca/" class="font-semibold text-[#16A34A] hover:underline">
+        Copyright &amp; DMCA policy
+      </a>{' '}
+      for takedown instructions.
+    </li>
+  </ul>
+</InfoPageLayout>

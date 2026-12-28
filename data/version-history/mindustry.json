@@ -1,0 +1,24 @@
+{
+  "slug": "mindustry",
+  "packageName": "io.anuke.mindustry",
+  "versions": [
+    {
+      "version": "8-fdroid-160.9",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 8-fdroid-160.9 from F-Droid.",
+      "androidRequirement": "5.0+",
+      "fileSize": "85 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "146",
+      "releaseDate": "2026-11-28",
+      "changelog": "Campaign balance adjustments and Android touch UI polish.",
+      "androidRequirement": "5.0+",
+      "fileSize": "85 MB",
+      "source": "F-Droid / GitHub Official",
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "org.thoughtcrime.securesms",
+  "slug": "signal",
+  "packageName": "org.thoughtcrime.securesms",
+  "name": "Signal Private Messenger",
+  "developer": "Signal Foundation",
+  "section": "apps",
+  "category": "security-privacy",
+  "distributionType": "open-source",
+  "description": "Signal is an independent, non-profit, open-source encrypted messaging and voice/video calling application for Android using the Signal Protocol for end-to-end encryption.",
+  "shortSummary": "Non-profit, open-source end-to-end encrypted messaging, voice, and video calls for Android.",
+  "features": [
+    "End-to-end encryption powered by the open-source Signal Protocol",
+    "Encrypted group chats, voice calls, and HD video calls",
+    "Disappearing messages and screen security options",
+    "Minimal metadata collection verified by open-source audits"
+  ],
+  "verifiedVersion": "8.39.5",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "8.39.5",
+      "releaseDate": "2026-12-16",
+      "changelog": "Official GitHub release 8.39.5.",
+      "androidRequirement": "5.0+",
+      "fileSize": "68 MB",
+      "source": "GitHub Releases",
+      "verified": true
+    },
+    {
+      "version": "7.28.3",
+      "releaseDate": "2026-12-22",
+      "changelog": "Call quality enhancements and backup verification updates.",
+      "androidRequirement": "5.0+",
+      "fileSize": "68 MB",
+      "source": "Signal Official Website / GitHub",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "5.0+",
+  "architecture": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "fileSize": "68 MB",
+  "icon": "/icons/apps/signal.svg",
+  "screenshots": [],
+  "officialWebsite": "https://signal.org/android/apk/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms",
+  "repositoryUrl": "https://github.com/signalapp/Signal-Android",
+  "downloadUrl": "https://signal.org/android/apk/",
+  "downloadLabel": "Official Signal APK & Play",
+  "officialSource": "Signal Foundation",
+  "license": "AGPL-3.0",
+  "whatsNew": "Improved group call connection reliability and Android 15 notification styling.",
+  "installationSteps": [
+    "Download Signal from Google Play or the official signal.org/android/apk/ page.",
+    "Verify the APK SHA-256 fingerprint published on signal.org if sideloading.",
+    "Register with your phone number and enable a Signal PIN."
+  ],
+  "faqs": [
+    {
+      "question": "Does Signal provide an official standalone APK?",
+      "answer": "Yes. Signal Foundation publishes a signed standalone APK at signal.org/android/apk/ with its SHA-256 signing certificate fingerprint."
+    }
+  ],
+  "relatedSlugs": [
+    "proton-vpn",
+    "bitwarden"
+  ],
+  "alternativeSlugs": [
+    "proton-vpn"
+  ],
+  "featured": false,
+  "trending": true,
+  "editorialPick": true,
+  "editorialNote": "Industry benchmark for private, open-source encrypted communication.",
+  "sourceAttribution": "Official Signal Foundation website and GitHub repository.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-16",
+  "seo": {
+    "title": "Signal APK for Android – Official Encrypted Messenger | APKORA",
+    "description": "Get Signal Private Messenger for Android from official Signal Foundation sources. Open-source AGPL-3.0 encryption with SHA-256 verification.",
+    "keywords": [
+      "Signal APK",
+      "Signal Android",
+      "encrypted messenger APK"
+    ],
+    "canonicalPath": "/apps/signal/",
+    "noindex": false
+  }
+}

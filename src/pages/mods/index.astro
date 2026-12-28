@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AppCard from '../../components/AppCard.astro';
+import { loadCategories, loadSectionRecords } from '../../lib/catalog';
+import { buildItemListJsonLd } from '../../lib/seo/metadata';
+
+const mods = loadSectionRecords('mods');
+const categories = loadCategories();
+const categoryMap = new Map(categories.map((c) => [c.slug, c.name]));
+const jsonLd = buildItemListJsonLd('Authorized Android Mods & Open-Source Forks', mods);
+---
+
+<BaseLayout
+  title="Authorized Android Mods & Open-Source Forks | APKORA"
+  description="Explore legitimately redistributable open-source Android forks and authorized community modifications with transparent source attribution."
+  canonicalPath="/mods/"
+  jsonLd={jsonLd}
+>
+  <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+    <Breadcrumbs
+      items={[{ name: 'Home', url: '/' }, { name: 'Authorized Mods', url: '/mods/' }]}
+    />
+    <div class="mb-6">
+      <h1 class="text-3xl font-extrabold tracking-tight text-[#0F172A] dark:text-white">
+        Authorized Mods & Open-Source Forks
+      </h1>
+      <p class="mt-2 max-w-3xl text-sm text-[#64748B] dark:text-slate-400">
+        APKORA strictly publishes authorized community forks and open-source clients with verifiable source repositories and licenses.
+      </p>
+    </div>
+
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {mods.map((app) => (
+        <AppCard app={app} categoryName={categoryMap.get(app.category)} />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,21 @@
+---
+import InfoPageLayout from '../components/InfoPageLayout.astro';
+---
+
+<InfoPageLayout
+  title="Download Safety | APKORA"
+  description="How APKORA keeps Android app discovery safe: cryptographic source verification, official links, and signature checks."
+  canonicalPath="/download-safety/"
+  heading="Download Safety"
+>
+  <p>
+    Installing Android software safely starts with verifying where the package comes from. APKORA
+    never hosts re-signed or unauthorized APKs.
+  </p>
+  <h2 class="pt-2 text-lg font-bold text-[#0F172A] dark:text-white">Safety Checklist</h2>
+  <ol class="list-decimal space-y-2 pl-5">
+    <li>Prefer Google Play or F-Droid when available for automatic signature verification.</li>
+    <li>When sideloading from an official developer website or GitHub Release, verify the published SHA-256 checksum.</li>
+    <li>Review requested Android permissions during installation and reject apps requesting unrelated access.</li>
+  </ol>
+</InfoPageLayout>

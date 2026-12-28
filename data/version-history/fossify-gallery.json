@@ -1,0 +1,24 @@
+{
+  "slug": "fossify-gallery",
+  "packageName": "org.fossify.gallery",
+  "versions": [
+    {
+      "version": "1.14.3",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 1.14.3 from F-Droid.",
+      "androidRequirement": "8.0+",
+      "fileSize": "14 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "1.5.2",
+      "releaseDate": "2026-12-12",
+      "changelog": "Improved RAW image thumbnail decoding and Material You color accents.",
+      "androidRequirement": "8.0+",
+      "fileSize": "14 MB",
+      "source": "Fossify GitHub / F-Droid",
+      "verified": true
+    }
+  ]
+}

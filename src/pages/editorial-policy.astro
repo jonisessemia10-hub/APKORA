@@ -1,0 +1,31 @@
+---
+import InfoPageLayout from '../components/InfoPageLayout.astro';
+---
+
+<InfoPageLayout
+  title="Editorial Policy | APKORA"
+  description="APKORA editorial standards for application verification, version tracking, and authorized forks."
+  canonicalPath="/editorial-policy/"
+  heading="Editorial Policy"
+>
+  <p>
+    Every published listing on APKORA must pass automated and editorial verification checks before
+    appearing in the public catalog.
+  </p>
+  <h2 class="pt-2 text-lg font-bold text-[#0F172A] dark:text-white">Our Core Principles</h2>
+  <ul class="list-disc space-y-2 pl-5">
+    <li>
+      <strong>Untrusted Discovery Separation:</strong> Public channel announcements (such as
+      Telegram discovery feeds) are treated strictly as untrusted signals. Claims such as "unlocked"
+      or "malware-free" are never trusted or published.
+    </li>
+    <li>
+      <strong>Official &amp; Authorized Sources Only:</strong> Download links must point to official
+      developer websites, Google Play, F-Droid, or official open-source GitHub repositories.
+    </li>
+    <li>
+      <strong>No Fabricated Metrics:</strong> APKORA never displays fake download counters, invented
+      star ratings, or synthetic user reviews.
+    </li>
+  </ul>
+</InfoPageLayout>

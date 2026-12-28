@@ -1,0 +1,84 @@
+{
+  "id": "com.duolingo",
+  "slug": "duolingo",
+  "packageName": "com.duolingo",
+  "name": "Duolingo",
+  "developer": "Duolingo, Inc.",
+  "section": "apps",
+  "category": "education",
+  "distributionType": "official",
+  "description": "Duolingo provides structured, bite-sized lessons for over 40 languages on Android, combining reading, listening, speaking, and spaced-repetition exercises.",
+  "shortSummary": "Interactive language learning app for Android with 40+ courses and spaced-repetition practice.",
+  "features": [
+    "40+ language courses including Spanish, French, Japanese, and German",
+    "Interactive speaking, listening, and translation exercises",
+    "Daily streak tracking and personalized review hubs",
+    "Offline lesson caching for supported tiers"
+  ],
+  "verifiedVersion": "6.12.4",
+  "mentionedVersion": "7.08.2",
+  "versionHistory": [
+    {
+      "version": "6.12.4",
+      "releaseDate": "2026-12-15",
+      "changelog": "Audio playback optimizations and course path refinements.",
+      "androidRequirement": "8.0+",
+      "fileSize": "82 MB",
+      "source": "Google Play Official",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "8.0+",
+  "architecture": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "fileSize": "82 MB",
+  "icon": "/icons/apps/duolingo.svg",
+  "screenshots": [],
+  "officialWebsite": "https://www.duolingo.com/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
+  "repositoryUrl": null,
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
+  "downloadLabel": "Get Official App on Google Play",
+  "officialSource": "Google Play Store",
+  "license": "Proprietary (Free with optional subscription)",
+  "whatsNew": "Improved audio exercise responsiveness and reduced app startup latency.",
+  "installationSteps": [
+    "Open the official Duolingo listing on Google Play.",
+    "Tap Install and wait for verification to complete.",
+    "Choose your target language and daily practice goal."
+  ],
+  "faqs": [
+    {
+      "question": "Can I use Duolingo without paying?",
+      "answer": "Yes. All language courses are accessible for free, with optional Super Duolingo subscriptions removing ads and adding unlimited hearts."
+    }
+  ],
+  "relatedSlugs": [
+    "alarmy",
+    "obsidian"
+  ],
+  "alternativeSlugs": [],
+  "featured": true,
+  "trending": false,
+  "editorialPick": false,
+  "sourceAttribution": "Official Google Play listing by Duolingo, Inc.",
+  "sourceMessageId": "18433",
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "Duolingo APK for Android – Courses & Official Download | APKORA",
+    "description": "Explore Duolingo for Android, supported language courses, Android 8.0+ compatibility, and official Google Play download.",
+    "keywords": [
+      "Duolingo APK",
+      "Duolingo Android",
+      "Duolingo latest version"
+    ],
+    "canonicalPath": "/apps/duolingo/",
+    "noindex": false
+  }
+}

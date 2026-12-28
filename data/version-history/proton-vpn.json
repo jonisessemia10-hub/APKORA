@@ -1,0 +1,24 @@
+{
+  "slug": "proton-vpn",
+  "packageName": "ch.protonvpn.android",
+  "versions": [
+    {
+      "version": "5.22.38.0",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 5.22.38.0 from F-Droid.",
+      "androidRequirement": "8.0+",
+      "fileSize": "48 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "5.7.92.0",
+      "releaseDate": "2026-12-18",
+      "changelog": "Improved WireGuard handshake recovery on mobile networks.",
+      "androidRequirement": "8.0+",
+      "fileSize": "48 MB",
+      "source": "GitHub Official Releases",
+      "verified": true
+    }
+  ]
+}

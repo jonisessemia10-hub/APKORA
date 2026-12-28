@@ -1,0 +1,23 @@
+---
+import InfoPageLayout from '../components/InfoPageLayout.astro';
+---
+
+<InfoPageLayout
+  title="Report a Broken Link | APKORA"
+  description="Report an outdated version, broken official link, or incorrect metadata on APKORA."
+  canonicalPath="/report-broken-link/"
+  heading="Report a Broken Link"
+>
+  <p>
+    Our automated quality-control checks run before every deployment, but upstream developer URLs
+    can occasionally move or deprecate.
+  </p>
+  <h2 class="pt-2 text-lg font-bold text-[#0F172A] dark:text-white">How to Report</h2>
+  <p>
+    Please open an issue in the APKORA GitHub repository with:
+  </p>
+  <ul class="list-disc space-y-1.5 pl-5">
+    <li>The APKORA page URL where you found the broken or outdated link.</li>
+    <li>The updated official developer URL (if known).</li>
+  </ul>
+</InfoPageLayout>

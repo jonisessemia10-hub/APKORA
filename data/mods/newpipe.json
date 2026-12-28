@@ -1,0 +1,95 @@
+{
+  "id": "org.schabi.newpipe",
+  "slug": "newpipe",
+  "packageName": "org.schabi.newpipe",
+  "name": "NewPipe",
+  "developer": "Team NewPipe",
+  "section": "mods",
+  "category": "open-source-forks",
+  "distributionType": "authorized-mod",
+  "description": "NewPipe is a lightweight, open-source privacy-friendly streaming frontend for Android that parses public video metadata without requiring proprietary Google Play Services or a Google account.",
+  "shortSummary": "Lightweight open-source video streaming client for Android with background play and local subscriptions.",
+  "features": [
+    "Background audio playback and Picture-in-Picture popup player",
+    "Local subscriptions, playlists, and watch history stored on-device",
+    "No Google Play Services or proprietary tracking SDKs",
+    "Supports up to 4K playback and PeerTube / SoundCloud feeds"
+  ],
+  "verifiedVersion": "0.29.3",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "0.29.3",
+      "releaseDate": "2026-11-10",
+      "changelog": "Official GitHub release 0.29.3.",
+      "androidRequirement": "5.0+",
+      "fileSize": "11 MB",
+      "source": "GitHub Releases",
+      "verified": true
+    },
+    {
+      "version": "0.27.5",
+      "releaseDate": "2026-12-21",
+      "changelog": "Extractor compatibility updates and ExoPlayer buffering improvements.",
+      "androidRequirement": "5.0+",
+      "fileSize": "11 MB",
+      "source": "NewPipe Official GitHub / F-Droid",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "5.0+",
+  "architecture": [
+    "universal"
+  ],
+  "fileSize": "11 MB",
+  "icon": "/icons/apps/newpipe.svg",
+  "screenshots": [],
+  "officialWebsite": "https://newpipe.net/",
+  "googlePlayUrl": null,
+  "repositoryUrl": "https://github.com/TeamNewPipe/NewPipe",
+  "downloadUrl": "https://newpipe.net/#download",
+  "downloadLabel": "Official NewPipe Download",
+  "officialSource": "Team NewPipe / GitHub",
+  "license": "GPL-3.0",
+  "whatsNew": "Updated stream extractor and smoother Picture-in-Picture transitions.",
+  "installationSteps": [
+    "Download NewPipe directly from newpipe.net or the official NewPipe F-Droid repository.",
+    "Verify the APK signature matches Team NewPipe's official signing key.",
+    "Import or create local subscriptions without signing in."
+  ],
+  "faqs": [
+    {
+      "question": "Why is NewPipe not on Google Play?",
+      "answer": "NewPipe is distributed directly via newpipe.net, GitHub Releases, and F-Droid because its lightweight open-source frontend does not use Google Play Services."
+    }
+  ],
+  "relatedSlugs": [
+    "vlc",
+    "fossify-gallery"
+  ],
+  "alternativeSlugs": [
+    "vlc"
+  ],
+  "featured": true,
+  "trending": false,
+  "editorialPick": true,
+  "editorialNote": "Lightweight, GPL-3.0 streaming client with full local subscription control.",
+  "sourceAttribution": "Official Team NewPipe website and GitHub repository.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-11-10",
+  "seo": {
+    "title": "NewPipe APK for Android – Official Open-Source Client | APKORA",
+    "description": "Get NewPipe for Android from official Team NewPipe sources. Lightweight GPL-3.0 video client with background playback and local subscriptions.",
+    "keywords": [
+      "NewPipe APK",
+      "NewPipe Android",
+      "open-source video client"
+    ],
+    "canonicalPath": "/mods/newpipe/",
+    "noindex": false
+  }
+}

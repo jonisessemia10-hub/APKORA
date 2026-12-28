@@ -1,0 +1,39 @@
+---
+import { ChevronRight } from 'lucide-astro';
+import { buildBreadcrumbJsonLd, type BreadcrumbItem } from '../lib/seo/metadata';
+
+interface Props {
+  items: BreadcrumbItem[];
+}
+
+const { items } = Astro.props;
+const jsonLd = buildBreadcrumbJsonLd(items);
+---
+
+<nav aria-label="Breadcrumb" class="mb-5">
+  <ol class="flex flex-wrap items-center gap-1.5 text-sm text-[#64748B] dark:text-slate-400">
+    {
+      items.map((item, idx) => {
+        const isLast = idx === items.length - 1;
+        return (
+          <li class="flex items-center gap-1.5">
+            {idx > 0 && <ChevronRight class="h-3.5 w-3.5 shrink-0 opacity-60" />}
+            {isLast ? (
+              <span class="font-medium text-[#0F172A] dark:text-slate-100" aria-current="page">
+                {item.name}
+              </span>
+            ) : (
+              <a
+                href={item.url}
+                class="hover:text-[#16A34A] dark:hover:text-[#22C55E] transition-colors"
+              >
+                {item.name}
+              </a>
+            )}
+          </li>
+        );
+      })
+    }
+  </ol>
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />

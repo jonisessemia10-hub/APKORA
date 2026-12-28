@@ -1,0 +1,24 @@
+{
+  "slug": "bitwarden",
+  "packageName": "com.x8bit.bitwarden",
+  "versions": [
+    {
+      "version": "2026.12.0-bwpm",
+      "releaseDate": "2026-12-11",
+      "changelog": "Official GitHub release 2026.12.0-bwpm.",
+      "androidRequirement": "10.0+",
+      "fileSize": "34 MB",
+      "source": "GitHub Releases",
+      "verified": true
+    },
+    {
+      "version": "2026.11.0",
+      "releaseDate": "2026-12-14",
+      "changelog": "Passkey autofill improvements and biometric unlock stability.",
+      "androidRequirement": "10.0+",
+      "fileSize": "34 MB",
+      "source": "GitHub Official Releases",
+      "verified": true
+    }
+  ]
+}

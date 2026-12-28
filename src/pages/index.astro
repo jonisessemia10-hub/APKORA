@@ -1,0 +1,277 @@
+---
+import { ArrowRight, Code2, Compass, Gamepad2, Search, ShieldCheck, Sparkles, TrendingUp } from 'lucide-astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import AppCard from '../components/AppCard.astro';
+import {
+  loadAllPublishedApps,
+  loadCategories,
+  loadPendingDiscoveries,
+} from '../lib/catalog';
+import { buildItemListJsonLd } from '../lib/seo/metadata';
+import { formatDate } from '../lib/utils';
+
+const allApps = loadAllPublishedApps();
+const categories = loadCategories();
+const pendingDiscoveries = loadPendingDiscoveries().slice(0, 6);
+const categoryMap = new Map(categories.map((c) => [c.slug, c.name]));
+
+const featuredApps = allApps.filter((a) => a.featured).slice(0, 6);
+const recentlyUpdated = allApps.slice(0, 6);
+const trendingApps = allApps.filter((a) => a.trending).slice(0, 6);
+const popularGames = allApps.filter((a) => a.section === 'games').slice(0, 6);
+const openSourceApps = allApps.filter((a) => a.distributionType === 'open-source').slice(0, 6);
+const authorizedMods = allApps.filter((a) => a.section === 'mods' || a.distributionType === 'authorized-mod').slice(0, 6);
+const editorialPicks = allApps.filter((a) => a.editorialPick).slice(0, 4);
+
+const homeJsonLd = buildItemListJsonLd('Featured Verified Android Applications', featuredApps);
+---
+
+<BaseLayout
+  title="APKORA – Verified Android Apps, Official APKs & Open-Source Alternatives"
+  description="Discover verified Android applications, official developer downloads, open-source software, and authorized community forks with transparent version tracking."
+  canonicalPath="/"
+  jsonLd={homeJsonLd}
+>
+  <!-- Compact Search & Above-the-Fold Priority -->
+  <section class="border-b border-slate-200/80 bg-white py-6 sm:py-8 dark:border-slate-800 dark:bg-slate-900">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-[#16A34A] dark:bg-emerald-950/70 dark:text-[#22C55E]">
+            <ShieldCheck class="h-3.5 w-3.5" />
+            Verified Official & Open-Source Android Directory
+          </div>
+          <h1 class="mt-2.5 text-2xl font-extrabold tracking-tight text-[#0F172A] sm:text-4xl dark:text-white">
+            Find Safe, Verified Android Apps
+          </h1>
+          <p class="mt-1.5 text-sm text-[#64748B] sm:text-base dark:text-slate-400">
+            Official developer releases, open-source alternatives, and authorized forks — never fake stats or unauthorized binaries.
+          </p>
+        </div>
+
+        <form action="/search/" method="get" role="search" class="w-full lg:max-w-md">
+          <div class="relative">
+            <Search class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" />
+            <input
+              type="search"
+              name="q"
+              placeholder="Search apps, games, developers..."
+              aria-label="Search Android applications"
+              class="w-full rounded-2xl border border-slate-200 bg-slate-50 py-3.5 pl-11 pr-24 text-sm text-[#0F172A] placeholder-slate-400 shadow-xs outline-none focus:border-[#16A34A] focus:bg-white focus:ring-2 focus:ring-[#16A34A]/20 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
+            />
+            <button
+              type="submit"
+              class="absolute right-2 top-1/2 -translate-y-1/2 rounded-xl bg-[#16A34A] px-4 py-2 text-xs font-bold text-white hover:bg-[#15803D]"
+            >
+              Search
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-7xl space-y-12 px-4 py-8 sm:px-6 lg:px-8">
+    <!-- Featured Applications (Above the Fold) -->
+    <section>
+      <div class="flex items-center justify-between gap-4">
+        <h2 class="flex items-center gap-2 text-xl font-bold text-[#0F172A] dark:text-white">
+          <Sparkles class="h-5 w-5 text-[#F97316]" />
+          Featured Applications
+        </h2>
+        <a href="/apps/" class="inline-flex items-center gap-1 text-sm font-semibold text-[#16A34A] hover:underline dark:text-[#22C55E]">
+          All Apps <ArrowRight class="h-4 w-4" />
+        </a>
+      </div>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {featuredApps.map((app) => (
+          <AppCard app={app} categoryName={categoryMap.get(app.category)} />
+        ))}
+      </div>
+    </section>
+
+    <!-- Recently Updated Apps -->
+    <section>
+      <div class="flex items-center justify-between gap-4">
+        <h2 class="text-xl font-bold text-[#0F172A] dark:text-white">Recently Updated Apps</h2>
+        <a href="/latest-updates/" class="inline-flex items-center gap-1 text-sm font-semibold text-[#16A34A] hover:underline dark:text-[#22C55E]">
+          Latest Updates <ArrowRight class="h-4 w-4" />
+        </a>
+      </div>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {recentlyUpdated.map((app) => (
+          <AppCard app={app} categoryName={categoryMap.get(app.category)} />
+        ))}
+      </div>
+    </section>
+
+    <!-- Trending Applications -->
+    <section>
+      <div class="flex items-center justify-between gap-4">
+        <h2 class="flex items-center gap-2 text-xl font-bold text-[#0F172A] dark:text-white">
+          <TrendingUp class="h-5 w-5 text-[#16A34A]" />
+          Trending Verified Releases
+        </h2>
+      </div>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {trendingApps.map((app) => (
+          <AppCard app={app} categoryName={categoryMap.get(app.category)} />
+        ))}
+      </div>
+    </section>
+
+    <!-- Popular Games -->
+    <section>
+      <div class="flex items-center justify-between gap-4">
+        <h2 class="flex items-center gap-2 text-xl font-bold text-[#0F172A] dark:text-white">
+          <Gamepad2 class="h-5 w-5 text-[#F97316]" />
+          Popular Android Games
+        </h2>
+        <a href="/games/" class="inline-flex items-center gap-1 text-sm font-semibold text-[#16A34A] hover:underline dark:text-[#22C55E]">
+          All Games <ArrowRight class="h-4 w-4" />
+        </a>
+      </div>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {popularGames.map((app) => (
+          <AppCard app={app} categoryName={categoryMap.get(app.category)} />
+        ))}
+      </div>
+    </section>
+
+    <!-- Open-Source Alternatives & Authorized Modifications -->
+    <div class="grid gap-10 lg:grid-cols-2">
+      <section>
+        <div class="flex items-center justify-between gap-4">
+          <h2 class="flex items-center gap-2 text-xl font-bold text-[#0F172A] dark:text-white">
+            <Code2 class="h-5 w-5 text-sky-600" />
+            Open-Source Alternatives
+          </h2>
+        </div>
+        <div class="mt-4 grid gap-4">
+          {openSourceApps.slice(0, 3).map((app) => (
+            <AppCard app={app} categoryName={categoryMap.get(app.category)} />
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <div class="flex items-center justify-between gap-4">
+          <h2 class="flex items-center gap-2 text-xl font-bold text-[#0F172A] dark:text-white">
+            <ShieldCheck class="h-5 w-5 text-[#16A34A]" />
+            Authorized Modifications & Forks
+          </h2>
+          <a href="/mods/" class="inline-flex items-center gap-1 text-sm font-semibold text-[#16A34A] hover:underline dark:text-[#22C55E]">
+            View All <ArrowRight class="h-4 w-4" />
+          </a>
+        </div>
+        <div class="mt-4 grid gap-4">
+          {authorizedMods.slice(0, 3).map((app) => (
+            <AppCard app={app} categoryName={categoryMap.get(app.category)} />
+          ))}
+        </div>
+      </section>
+    </div>
+
+    <!-- Editorial Recommendations -->
+    <section class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+      <h2 class="text-xl font-bold text-[#0F172A] dark:text-white">Editorial Recommendations</h2>
+      <p class="mt-1 text-sm text-[#64748B] dark:text-slate-400">
+        Hand-reviewed Android software selected for transparency, reliability, and clean permissions.
+      </p>
+      <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {editorialPicks.map((app) => (
+          <a
+            href={app.seo.canonicalPath}
+            class="rounded-2xl border border-slate-100 bg-slate-50 p-4 transition-colors hover:border-[#16A34A]/40 dark:border-slate-800 dark:bg-slate-800/50"
+          >
+            <div class="flex items-center gap-3">
+              <img src={app.icon} alt={app.name} width="40" height="40" class="h-10 w-10 rounded-xl" />
+              <div class="min-w-0">
+                <div class="truncate text-sm font-bold text-[#0F172A] dark:text-white">{app.name}</div>
+                <div class="text-xs text-[#16A34A] dark:text-[#22C55E]">v{app.verifiedVersion}</div>
+              </div>
+            </div>
+            {app.editorialNote && (
+              <p class="mt-2.5 text-xs leading-relaxed text-[#64748B] dark:text-slate-400">
+                {app.editorialNote}
+              </p>
+            )}
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <!-- Application Categories -->
+    <section>
+      <div class="flex items-center justify-between gap-4">
+        <h2 class="flex items-center gap-2 text-xl font-bold text-[#0F172A] dark:text-white">
+          <Compass class="h-5 w-5 text-[#16A34A]" />
+          Application Categories
+        </h2>
+        <a href="/categories/" class="inline-flex items-center gap-1 text-sm font-semibold text-[#16A34A] hover:underline dark:text-[#22C55E]">
+          Browse All <ArrowRight class="h-4 w-4" />
+        </a>
+      </div>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+        {categories.map((cat) => (
+          <a
+            href={`/categories/${cat.slug}/`}
+            class="rounded-2xl border border-slate-200 bg-white p-4 transition-colors hover:border-[#16A34A]/50 hover:bg-emerald-50/30 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-[#22C55E]/40"
+          >
+            <h3 class="text-sm font-bold text-[#0F172A] dark:text-white">{cat.name}</h3>
+            <p class="mt-1 line-clamp-2 text-xs text-[#64748B] dark:text-slate-400">{cat.description}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <!-- Latest Telegram Discoveries (Transparent Discovery Feed) -->
+    <section class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+      <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-[#0F172A] dark:text-white">
+            Latest Telegram Discoveries
+          </h2>
+          <p class="mt-1 text-xs text-[#64748B] dark:text-slate-400">
+            Recent announcements spotted on public discovery feeds. Unverified items remain quarantined until matched to official developer sources.
+          </p>
+        </div>
+        <a href="/editorial-policy/" class="text-xs font-semibold text-[#16A34A] hover:underline">
+          How verification works
+        </a>
+      </div>
+
+      {pendingDiscoveries.length > 0 ? (
+        <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {pendingDiscoveries.map((item) => (
+            <div class="rounded-2xl border border-slate-100 bg-slate-50 p-3.5 text-xs dark:border-slate-800 dark:bg-slate-800/50">
+              <div class="flex items-center justify-between gap-2">
+                <span class="truncate font-bold text-[#0F172A] dark:text-white">{item.name}</span>
+                <span class="shrink-0 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-semibold text-amber-800 dark:bg-amber-950 dark:text-amber-300">
+                  Pending Review
+                </span>
+              </div>
+              <p class="mt-1 text-[#64748B] dark:text-slate-400">
+                {item.mentionedVersion ? `Mentioned v${item.mentionedVersion}` : 'Version unverified'}
+                {item.androidRequirement ? ` · Android ${item.androidRequirement}` : ''}
+                {item.publishedAt ? ` · ${formatDate(item.publishedAt)}` : ''}
+              </p>
+              <a
+                href={item.googlePlaySearchUrl}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                class="mt-2 inline-block font-semibold text-[#16A34A] hover:underline"
+              >
+                Search Official Publisher on Google Play &rarr;
+              </a>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <p class="mt-4 text-sm text-[#64748B] dark:text-slate-400">
+          All recent discoveries have been processed. Automated sync runs every 15 minutes via GitHub Actions.
+        </p>
+      )}
+    </section>
+  </div>
+</BaseLayout>

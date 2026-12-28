@@ -1,0 +1,25 @@
+---
+import InfoPageLayout from '../components/InfoPageLayout.astro';
+---
+
+<InfoPageLayout
+  title="Submit an Application | APKORA"
+  description="Submit an official Android app, open-source project, or authorized fork for inclusion in APKORA."
+  canonicalPath="/submit-app/"
+  heading="Submit an Application"
+>
+  <p>
+    Developers and open-source maintainers can submit verified Android applications for inclusion in
+    the APKORA catalog.
+  </p>
+  <h2 class="pt-2 text-lg font-bold text-[#0F172A] dark:text-white">Submission Requirements</h2>
+  <ul class="list-disc space-y-2 pl-5">
+    <li>Valid Android package ID (e.g., <code>org.example.app</code>).</li>
+    <li>Official download URL (Google Play, F-Droid, GitHub Releases, or official domain).</li>
+    <li>Clear license information and accurate Android version requirement.</li>
+  </ul>
+  <p>
+    To submit, open a pull request adding a validated JSON record under <code>data/apps/</code>,{' '}
+    <code>data/games/</code>, or <code>data/mods/</code>, or open a GitHub issue with the details above.
+  </p>
+</InfoPageLayout>

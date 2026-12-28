@@ -1,0 +1,89 @@
+{
+  "id": "droom.sleepIfUCan",
+  "slug": "alarmy",
+  "packageName": "droom.sleepIfUCan",
+  "name": "Alarmy",
+  "developer": "Delight Room Co., Ltd.",
+  "section": "apps",
+  "category": "productivity",
+  "distributionType": "official",
+  "description": "Alarmy is a mission-based alarm clock application for Android designed to help heavy sleepers wake up reliably. Instead of relying solely on a standard snooze button, Alarmy offers wake-up missions including photo matching, math problems, barcode scanning, and step counting.",
+  "shortSummary": "Mission-based alarm clock for Android with photo, math, barcode, and step wake-up challenges.",
+  "features": [
+    "Photo, barcode, math, and shake wake-up missions",
+    "Loud ringtones and gentle wake-up volume fade-in",
+    "Morning weather and quick routine briefing",
+    "Sleep soundscapes and bedtime reminders",
+    "Backup alarm sound to prevent accidental silencing"
+  ],
+  "verifiedVersion": "27.01.3",
+  "mentionedVersion": "27.01.3",
+  "versionHistory": [
+    {
+      "version": "27.01.3",
+      "releaseDate": "2026-12-20",
+      "changelog": "Stability improvements for Android 14+ exact alarm scheduling and mission reliability.",
+      "androidRequirement": "7.0+",
+      "fileSize": "74 MB",
+      "source": "Google Play Official",
+      "verified": true
+    },
+    {
+      "version": "26.90.0",
+      "releaseDate": "2026-11-12",
+      "changelog": "Updated morning routine card layout and battery optimization guidance.",
+      "androidRequirement": "7.0+",
+      "fileSize": "72 MB",
+      "source": "Google Play Official",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "7.0+",
+  "architecture": ["arm64-v8a", "armeabi-v7a"],
+  "fileSize": "74 MB",
+  "icon": "/icons/apps/alarmy.svg",
+  "screenshots": [],
+  "officialWebsite": "https://alar.my/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=droom.sleepIfUCan",
+  "repositoryUrl": null,
+  "downloadUrl": "https://play.google.com/store/apps/details?id=droom.sleepIfUCan",
+  "downloadLabel": "Get Official App on Google Play",
+  "officialSource": "Google Play Store",
+  "license": "Proprietary (Free with optional in-app purchases)",
+  "whatsNew": "Improved exact-alarm scheduling reliability on Android 14 and Android 15 devices.",
+  "installationSteps": [
+    "Tap 'Get Official App on Google Play' to open the verified Delight Room listing.",
+    "Install Alarmy directly from Google Play to ensure cryptographic signature verification.",
+    "Grant exact-alarm and notification permissions when prompted so missions trigger on time."
+  ],
+  "faqs": [
+    {
+      "question": "Is Alarmy free to use on Android?",
+      "answer": "Yes. Core alarm features and several wake-up missions (including math and photo missions) are free, with optional subscription tiers for advanced sleep tracking."
+    },
+    {
+      "question": "What Android version does Alarmy require?",
+      "answer": "Alarmy requires Android 7.0 (Nougat) or higher and supports both arm64-v8a and armeabi-v7a devices."
+    }
+  ],
+  "relatedSlugs": ["obsidian", "duolingo"],
+  "alternativeSlugs": ["fossify-gallery"],
+  "featured": true,
+  "trending": true,
+  "editorialPick": true,
+  "editorialNote": "Reliable mission-based alarm clock with clear exact-alarm permission handling.",
+  "sourceAttribution": "Official Google Play listing by Delight Room Co., Ltd.; version discovery cross-checked.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "seo": {
+    "title": "Alarmy APK for Android – Features & Official Download | APKORA",
+    "description": "Explore Alarmy for Android, its alarm features, device compatibility, installation instructions and official download options.",
+    "keywords": ["Alarmy APK", "Alarmy Android", "Alarmy latest version", "Alarmy official download"],
+    "canonicalPath": "/apps/alarmy/",
+    "noindex": false
+  }
+}

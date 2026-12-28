@@ -1,0 +1,96 @@
+{
+  "id": "com.x8bit.bitwarden",
+  "slug": "bitwarden",
+  "packageName": "com.x8bit.bitwarden",
+  "name": "Bitwarden Password Manager",
+  "developer": "Bitwarden Inc.",
+  "section": "apps",
+  "category": "security-privacy",
+  "distributionType": "open-source",
+  "description": "Bitwarden is an open-source password and passkey manager for Android featuring zero-knowledge AES-256 encryption, Android Autofill integration, and optional self-hosting.",
+  "shortSummary": "Open-source password and passkey manager with zero-knowledge encryption and Android Autofill.",
+  "features": [
+    "Zero-knowledge AES-256-CBC and Argon2id encryption",
+    "Native Android Autofill and Passkey support",
+    "Built-in TOTP authenticator and password generator",
+    "Cross-device sync or self-hosted Vaultwarden compatibility"
+  ],
+  "verifiedVersion": "2026.12.0-bwpm",
+  "mentionedVersion": null,
+  "versionHistory": [
+    {
+      "version": "2026.12.0-bwpm",
+      "releaseDate": "2026-12-11",
+      "changelog": "Official GitHub release 2026.12.0-bwpm.",
+      "androidRequirement": "10.0+",
+      "fileSize": "34 MB",
+      "source": "GitHub Releases",
+      "verified": true
+    },
+    {
+      "version": "2026.11.0",
+      "releaseDate": "2026-12-14",
+      "changelog": "Passkey autofill improvements and biometric unlock stability.",
+      "androidRequirement": "10.0+",
+      "fileSize": "34 MB",
+      "source": "GitHub Official Releases",
+      "verified": true
+    }
+  ],
+  "androidRequirement": "10.0+",
+  "architecture": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "fileSize": "34 MB",
+  "icon": "/icons/apps/bitwarden.svg",
+  "screenshots": [],
+  "officialWebsite": "https://bitwarden.com/",
+  "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden",
+  "repositoryUrl": "https://github.com/bitwarden/android",
+  "downloadUrl": "https://github.com/bitwarden/android/releases",
+  "downloadLabel": "Official GitHub & Play Releases",
+  "officialSource": "Bitwarden Inc. / GitHub",
+  "license": "GPL-3.0",
+  "whatsNew": "Enhanced passkey credential provider integration on Android 14+.",
+  "installationSteps": [
+    "Install Bitwarden from Google Play, F-Droid repo, or GitHub Releases.",
+    "Enable Bitwarden as your Autofill service in Android System Settings.",
+    "Configure biometric unlock and two-factor authentication."
+  ],
+  "faqs": [
+    {
+      "question": "Is Bitwarden free on Android?",
+      "answer": "Yes. Unlimited password storage and cross-device sync are free for personal use."
+    }
+  ],
+  "relatedSlugs": [
+    "proton-vpn",
+    "signal",
+    "firefox"
+  ],
+  "alternativeSlugs": [],
+  "featured": false,
+  "trending": false,
+  "editorialPick": true,
+  "editorialNote": "Transparent, audited password manager with full passkey support.",
+  "sourceAttribution": "Official Bitwarden GitHub repository and Google Play listing.",
+  "sourceMessageId": null,
+  "verificationStatus": "verified",
+  "publicationStatus": "published",
+  "lastVerifiedDate": "2026-12-27",
+  "createdDate": "2026-12-27",
+  "updatedDate": "2026-12-11",
+  "seo": {
+    "title": "Bitwarden APK for Android – Open-Source Password Manager | APKORA",
+    "description": "Explore Bitwarden for Android, zero-knowledge encryption, passkey autofill, Android 10+ compatibility, and official GitHub & Play downloads.",
+    "keywords": [
+      "Bitwarden APK",
+      "Bitwarden Android",
+      "open-source password manager"
+    ],
+    "canonicalPath": "/apps/bitwarden/",
+    "noindex": false
+  }
+}

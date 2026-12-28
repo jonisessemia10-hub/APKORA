@@ -1,0 +1,24 @@
+{
+  "slug": "shattered-pixel-dungeon",
+  "packageName": "com.shatteredpixel.shatteredpixeldungeon",
+  "versions": [
+    {
+      "version": "4.0.4",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 4.0.4 from F-Droid.",
+      "androidRequirement": "5.0+",
+      "fileSize": "22 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "3.0.1",
+      "releaseDate": "2026-12-08",
+      "changelog": "Hero balance adjustments and Android 15 edge-to-edge display support.",
+      "androidRequirement": "5.0+",
+      "fileSize": "22 MB",
+      "source": "GitHub Official / F-Droid",
+      "verified": true
+    }
+  ]
+}

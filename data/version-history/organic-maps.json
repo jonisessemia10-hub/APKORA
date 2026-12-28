@@ -1,0 +1,24 @@
+{
+  "slug": "organic-maps",
+  "packageName": "app.organicmaps",
+  "versions": [
+    {
+      "version": "2026.12.23-1-FDroid",
+      "releaseDate": "2026-12-27",
+      "changelog": "Verified official release 2026.12.23-1-FDroid from F-Droid.",
+      "androidRequirement": "5.0+",
+      "fileSize": "76 MB",
+      "source": "F-Droid Official Repository",
+      "verified": true
+    },
+    {
+      "version": "2026.12.1",
+      "releaseDate": "2026-12-17",
+      "changelog": "Updated OpenStreetMap world data and Android Auto stability fixes.",
+      "androidRequirement": "5.0+",
+      "fileSize": "76 MB",
+      "source": "F-Droid / GitHub Official",
+      "verified": true
+    }
+  ]
+}

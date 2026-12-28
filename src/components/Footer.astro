@@ -1,0 +1,64 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="mt-16 border-t border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <a href="/" class="flex items-center gap-2 text-[#0F172A] dark:text-white">
+          <img src="/favicon.svg" alt="APKORA" width="28" height="28" class="h-7 w-7 rounded-lg" />
+          <span class="text-lg font-extrabold tracking-tight">APKORA</span>
+        </a>
+        <p class="mt-3 text-sm leading-relaxed text-[#64748B] dark:text-slate-400">
+          Independent Android application directory focused on verified official releases,
+          open-source software, and authorized community forks.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-[#0F172A] dark:text-white">
+          Directory
+        </h3>
+        <ul class="mt-3 space-y-2 text-sm text-[#64748B] dark:text-slate-400">
+          <li><a href="/apps/" class="hover:text-[#16A34A]">Android Apps</a></li>
+          <li><a href="/games/" class="hover:text-[#16A34A]">Android Games</a></li>
+          <li><a href="/mods/" class="hover:text-[#16A34A]">Authorized Mods & Forks</a></li>
+          <li><a href="/latest-updates/" class="hover:text-[#16A34A]">Latest Updates</a></li>
+          <li><a href="/categories/" class="hover:text-[#16A34A]">All Categories</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-[#0F172A] dark:text-white">
+          Resources
+        </h3>
+        <ul class="mt-3 space-y-2 text-sm text-[#64748B] dark:text-slate-400">
+          <li><a href="/installation-guides/" class="hover:text-[#16A34A]">Android Installation Guides</a></li>
+          <li><a href="/download-safety/" class="hover:text-[#16A34A]">Download Safety</a></li>
+          <li><a href="/editorial-policy/" class="hover:text-[#16A34A]">Editorial Policy</a></li>
+          <li><a href="/submit-app/" class="hover:text-[#16A34A]">Submit an Application</a></li>
+          <li><a href="/report-broken-link/" class="hover:text-[#16A34A]">Report a Broken Link</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-[#0F172A] dark:text-white">
+          Legal & Info
+        </h3>
+        <ul class="mt-3 space-y-2 text-sm text-[#64748B] dark:text-slate-400">
+          <li><a href="/about/" class="hover:text-[#16A34A]">About Us</a></li>
+          <li><a href="/contact/" class="hover:text-[#16A34A]">Contact Us</a></li>
+          <li><a href="/privacy-policy/" class="hover:text-[#16A34A]">Privacy Policy</a></li>
+          <li><a href="/terms-of-use/" class="hover:text-[#16A34A]">Terms of Use</a></li>
+          <li><a href="/dmca/" class="hover:text-[#16A34A]">Copyright & DMCA</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-6 text-xs text-[#64748B] sm:flex-row dark:border-slate-800 dark:text-slate-400">
+      <p>&copy; {year} APKORA. All trademarks belong to their respective developers.</p>
+      <p>APKORA does not host or redistribute unauthorized modified APKs.</p>
+    </div>
+  </div>
+</footer>

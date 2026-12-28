@@ -1,0 +1,24 @@
+{
+  "slug": "newpipe",
+  "packageName": "org.schabi.newpipe",
+  "versions": [
+    {
+      "version": "0.29.3",
+      "releaseDate": "2026-11-10",
+      "changelog": "Official GitHub release 0.29.3.",
+      "androidRequirement": "5.0+",
+      "fileSize": "11 MB",
+      "source": "GitHub Releases",
+      "verified": true
+    },
+    {
+      "version": "0.27.5",
+      "releaseDate": "2026-12-21",
+      "changelog": "Extractor compatibility updates and ExoPlayer buffering improvements.",
+      "androidRequirement": "5.0+",
+      "fileSize": "11 MB",
+      "source": "NewPipe Official GitHub / F-Droid",
+      "verified": true
+    }
+  ]
+}

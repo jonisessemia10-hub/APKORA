@@ -1,0 +1,117 @@
+---
+import { Menu, Moon, Search, Sun, X } from 'lucide-astro';
+
+const currentPath = Astro.url.pathname;
+
+const navLinks = [
+  { href: '/', label: 'Home' },
+  { href: '/apps/', label: 'Apps' },
+  { href: '/games/', label: 'Games' },
+  { href: '/mods/', label: 'Authorized Mods' },
+  { href: '/latest-updates/', label: 'Latest Updates' },
+  { href: '/categories/', label: 'Categories' },
+];
+---
+
+<header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/95">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+    <div class="flex items-center gap-6">
+      <a href="/" class="flex items-center gap-2.5 text-[#0F172A] dark:text-white" aria-label="APKORA Home">
+        <img src="/favicon.svg" alt="APKORA logo" width="34" height="34" class="h-8.5 w-8.5 rounded-lg" />
+        <span class="text-xl font-extrabold tracking-tight">APKORA</span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden lg:flex lg:items-center lg:gap-1">
+        {
+          navLinks.map((link) => {
+            const active =
+              link.href === '/'
+                ? currentPath === '/'
+                : currentPath.startsWith(link.href);
+            return (
+              <a
+                href={link.href}
+                class={`rounded-lg px-3 py-1.5 text-sm font-medium transition-colors ${
+                  active
+                    ? 'bg-emerald-50 text-[#16A34A] dark:bg-emerald-950/60 dark:text-[#22C55E]'
+                    : 'text-slate-600 hover:bg-slate-100 hover:text-[#0F172A] dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white'
+                }`}
+              >
+                {link.label}
+              </a>
+            );
+          })
+        }
+      </nav>
+    </div>
+
+    <div class="flex items-center gap-2.5">
+      <div class="relative hidden sm:block">
+        <form action="/search/" method="get" role="search" class="relative">
+          <Search class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+          <input
+            id="header-search-input"
+            type="search"
+            name="q"
+            placeholder="Search verified apps..."
+            autocomplete="off"
+            aria-label="Search Android apps"
+            class="w-52 rounded-xl border border-slate-200 bg-slate-50 py-1.5 pl-9 pr-3 text-sm text-[#0F172A] placeholder-slate-400 outline-none transition-all focus:w-64 focus:border-[#16A34A] focus:bg-white focus:ring-2 focus:ring-[#16A34A]/20 dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:focus:bg-slate-800"
+          />
+        </form>
+        <div
+          id="header-search-dropdown"
+          class="absolute right-0 mt-2 hidden w-80 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-lg dark:border-slate-700 dark:bg-slate-900"
+        ></div>
+      </div>
+
+      <button
+        id="theme-toggle"
+        type="button"
+        aria-label="Toggle dark mode"
+        class="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 hover:text-[#0F172A] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
+      >
+        <Sun class="hidden h-4 w-4 dark:block" />
+        <Moon class="block h-4 w-4 dark:hidden" />
+      </button>
+
+      <button
+        id="mobile-menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        class="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 lg:hidden dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"
+      >
+        <Menu class="h-5 w-5" id="menu-open-icon" />
+        <X class="hidden h-5 w-5" id="menu-close-icon" />
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 py-4 lg:hidden dark:border-slate-800 dark:bg-slate-950">
+    <form action="/search/" method="get" role="search" class="mb-3 sm:hidden">
+      <div class="relative">
+        <Search class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+        <input
+          type="search"
+          name="q"
+          placeholder="Search verified apps..."
+          class="w-full rounded-xl border border-slate-200 bg-slate-50 py-2 pl-9 pr-3 text-sm dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+        />
+      </div>
+    </form>
+    <nav class="flex flex-col gap-1" aria-label="Mobile Navigation">
+      {
+        navLinks.map((link) => (
+          <a
+            href={link.href}
+            class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            {link.label}
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+</header>
