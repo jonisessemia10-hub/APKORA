@@ -3,4 +3,4 @@ Allow: /
 Disallow: /search/
 Disallow: /404
 
-Sitemap: https://apkora.web.app/sitemap-index.xml
+Sitemap: https://apkora-1edec.web.app/sitemap-index.xml

@@ -1,6 +1,6 @@
 export const SITE_CONFIG = {
   name: import.meta.env?.PUBLIC_SITE_NAME || 'APKORA',
-  url: (import.meta.env?.PUBLIC_SITE_URL || 'https://apkora.web.app').replace(/\/+$/, ''),
+  url: (import.meta.env?.PUBLIC_SITE_URL || 'https://apkora-1edec.web.app').replace(/\/+$/, ''),
   description:
     'Discover verified Android applications, official downloads, open-source alternatives, and authorized modifications with transparent version tracking.',
   gaMeasurementId: import.meta.env?.PUBLIC_GA_MEASUREMENT_ID || '',

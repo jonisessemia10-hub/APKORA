@@ -79,7 +79,7 @@ jobs:
       - name: Build Astro static site
         if: steps.changes.outputs.public_changed == 'true' || github.event_name == 'push' || inputs.force_deploy == 'true'
         env:
-          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || 'https://apkora.web.app' }}
+          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || 'https://apkora-1edec.web.app' }}
           PUBLIC_GA_MEASUREMENT_ID: ${{ vars.PUBLIC_GA_MEASUREMENT_ID }}
           PUBLIC_GSC_VERIFICATION: ${{ vars.PUBLIC_GSC_VERIFICATION }}
         run: npm run build
